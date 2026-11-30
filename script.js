@@ -125,19 +125,33 @@
     if (rows.length) show(0);
   }
 
-  /* Work page filter */
+  /* Work page: filter by kind of work, or open Brands and pick a hotel brand */
   const filters = qsa('.work-filter[data-filter]');
   if (filters.length) {
     const items = qsa('.wk, .work-page-item');
     const count = qs('#filterCount');
-    filters.forEach((b) => b.addEventListener('click', () => {
-      filters.forEach((x) => { x.classList.toggle('is-active', x === b); x.setAttribute('aria-pressed', String(x === b)); });
+    const panel = qs('#brandPanel');
+    const grid = qs('#workGrid');
+    const show = (test, label, filtered = true) => {
+      if (grid) grid.classList.toggle('is-filtered', filtered);
       let n = 0;
-      items.forEach((it) => {
-        const show = b.dataset.filter === 'all' || (it.dataset.category || '').split(' ').includes(b.dataset.filter);
-        it.classList.toggle('is-hidden', !show); if (show) n++;
-      });
-      if (count) count.textContent = n + (n === 1 ? ' project' : ' projects');
+      items.forEach((it) => { const on = test(it); it.classList.toggle('is-hidden', !on); if (on) n++; });
+      if (count) count.textContent = (label ? label + ': ' : '') + n + (n === 1 ? ' project' : ' projects');
+    };
+    const activate = (b) => filters.forEach((x) => { x.classList.toggle('is-active', x === b); x.setAttribute('aria-pressed', String(x === b)); });
+    filters.forEach((b) => b.addEventListener('click', () => {
+      activate(b);
+      const f = b.dataset.filter;
+      if (panel) panel.hidden = f !== 'brands';
+      if (f === 'brands') { show(() => true, '', false); return; }
+      if (f === 'all') { show(() => true, '', false); return; }
+      show((it) => f === 'all' || (it.dataset.category || '').split(' ').includes(f));
+    }));
+    qsa('[data-brand-pick]').forEach((p) => p.addEventListener('click', () => {
+      const brand = p.dataset.brandPick;
+      qsa('[data-brand-pick]').forEach((x) => x.classList.toggle('is-active', x === p));
+      show((it) => it.dataset.brand === brand, p.querySelector('.wb__name').textContent);
+      qs('#workGrid')?.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
     }));
   }
 })();
