@@ -142,7 +142,7 @@ h3 { font-size: var(--t-h3); line-height: 1; letter-spacing: -.01em; }
 .header.is-scrolled { border-bottom-color: var(--rule); }
 .logo {
   font-family: var(--f-display); font-weight: 800; text-transform: uppercase;
-  font-size: 1.5rem; line-height: .86; letter-spacing: -.01em; display: inline-block;
+  font-size: 2rem; line-height: .86; letter-spacing: -.01em; display: inline-block;
 }
 .logo span { display: block; }
 .nav-main { display: flex; align-items: center; gap: clamp(2.4rem, 3vw, 5.6rem); }
@@ -370,11 +370,11 @@ body.nav-open .header { background: var(--dark); color: var(--on-dark); }
 /* ============================================================
    FOOTER
    ============================================================ */
-.footer { background: var(--dark); color: var(--on-dark); padding: clamp(8rem, 9vw, 13rem) var(--gutter) 3.2rem; }
+.footer { background: var(--dark); color: var(--on-dark); padding: clamp(6.4rem, 7vw, 10rem) var(--gutter) 3.2rem; }
 .footer__cta { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: 3.2rem; align-items: end;
   padding-bottom: clamp(6.4rem, 7vw, 10rem); border-bottom: 1px solid var(--rule-dark); }
-.footer__title { font-size: var(--t-title); line-height: .94; letter-spacing: -.025em; }
-.footer__title span { color: var(--red-on-dark); }
+.footer__title { font-size: var(--t-title); line-height: .9; letter-spacing: -.03em; }
+.footer__title span { color: inherit; }
 .footer__cta-side { display: grid; gap: 2.4rem; justify-items: start; }
 .footer__cta-side p { color: var(--on-dark-2); max-width: 36ch; }
 .footer__mail { font-size: var(--t-lead); border-bottom: 1px solid var(--rule-dark); padding-bottom: .4rem; }
@@ -746,3 +746,30 @@ a.wk__media:hover .btn { background: var(--white); border-color: var(--white); c
 @media (max-width: 960px) { .films__grid { grid-template-columns: repeat(3, 1fr); } .film--wide { grid-column: 1 / -1; } }
 @media (max-width: 560px) { .films__grid { grid-template-columns: 1fr 1fr; } .film--tall:last-child { display: none; } }
 .lb-item[data-shape="tall"] img { object-position: 50% 25%; }
+
+/* Work: Brands view, a grid of hotel brands with project counts */
+.wb-panel { padding: 0 var(--gutter) 4rem; }
+.wb-panel[hidden] { display: none; }
+.wb-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); border-top: 1px solid var(--rule); border-left: 1px solid var(--rule); }
+.wb { width: 100%; min-height: 14rem; display: flex; flex-direction: column; justify-content: space-between; gap: 2rem; padding: 1.6rem;
+  text-align: left; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); transition: background .2s, color .2s; }
+.wb:hover { background: rgba(20,20,20,.04); }
+.wb.is-active { background: var(--ink); color: var(--white); }
+.wb__count { font-family: var(--f-mono); font-size: var(--t-label); letter-spacing: .14em; text-transform: uppercase; color: var(--red); }
+.wb.is-active .wb__count { color: var(--red-on-dark); }
+.wb__name { font-family: var(--f-display); font-weight: 700; text-transform: uppercase; font-size: clamp(1.8rem, 1.4vw, 2.4rem); line-height: 1.05; }
+@media (max-width: 1100px) { .wb-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .wb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.project-related--top { margin-top: 0; padding-top: 4rem; border-top: 0; }
+/* Work hero: filters get their own full-width row so all six sit on one line */
+.work-hero-side { display: contents; }
+.work-hero-sub { grid-column: 9 / 13; align-self: end; }
+.work-hero .work-filter-bar { grid-column: 1 / -1; margin-top: 1.6rem; }
+.work-hero .work-filter-count { grid-column: 1 / -1; }
+@media (max-width: 1000px) { .work-hero-sub { grid-column: 1 / -1; } }
+@media (max-width: 700px) { .work-hero .work-filter { flex: 1 0 33%; border-bottom: 1px solid var(--ink); } }
+
+/* Work: with a filter on, the overview tile drops to the 2 x 2 grid like every other project */
+.wk-grid.is-filtered .wk--lg { grid-column: span 6; }
+.wk-grid.is-filtered .wk--lg .wk__title { font-size: clamp(3rem, 3.4vw, 5.6rem); }
+@media (max-width: 1000px) { .wk-grid.is-filtered .wk--lg { grid-column: 1 / -1; } }
