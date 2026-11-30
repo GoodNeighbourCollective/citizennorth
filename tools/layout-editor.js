@@ -1,7 +1,7 @@
 // Citizen North — in-page layout editor. Loaded only by tools/layout-server.mjs.
 (() => {
   const layouts = [...document.querySelectorAll('[data-layout]')];
-  document.documentElement.classList.add('le-on');
+  // Starts as a plain preview of the site; "Edit layout" turns on outlines, controls and dragging.
 
   let page = decodeURIComponent(location.pathname.replace(/^\//, ''));
   if (!page || page.endsWith('/')) page += 'index.html';   // folder URLs: /work/fairmont-mayakoba/
@@ -11,8 +11,8 @@
 
   // ---------- toolbar ----------
   const bar = document.createElement('div');
-  bar.className = 'le-bar';
-  bar.innerHTML = layouts.length
+  bar.className = 'le-bar le-bar--min';
+  const fullBar = layouts.length
     ? `<strong>Layout mode</strong>
        <span class="le-hint">Drag photos to reorder · pick a size · add from the tray</span>
        <span class="le-status" aria-live="polite"></span>
@@ -20,9 +20,11 @@
        <button type="button" class="le-btn" data-act="reset">Discard changes</button>
        <button type="button" class="le-btn le-btn--primary" data-act="save" disabled>Save layout</button>`
     : `<strong>Layout mode</strong><span class="le-hint">Nothing on this page can be arranged yet.</span>`;
+  bar.innerHTML = '<button type="button" class="le-btn le-btn--primary" data-act="edit">Edit layout</button>';
   document.body.appendChild(bar);
-  const status = bar.querySelector('.le-status');
-  const saveBtn = bar.querySelector('[data-act="save"]');
+  let status = null;
+  let saveBtn = null;
+  let editing = false;
 
   const setDirty = (v) => {
     dirty = v;
@@ -142,6 +144,14 @@
 
   const clearMarks = () => document.querySelectorAll('.le-before,.le-after').forEach((n) => n.classList.remove('le-before', 'le-after'));
 
+  function startEditing() {
+  if (editing) return;
+  editing = true;
+  document.documentElement.classList.add('le-on');
+  bar.classList.remove('le-bar--min');
+  bar.innerHTML = fullBar;
+  status = bar.querySelector('.le-status');
+  saveBtn = bar.querySelector('[data-act="save"]');
   for (const box of layouts) {
     [...box.children].filter((c) => c.dataset.block).forEach((el) => decorate(box, el));
 
@@ -168,10 +178,12 @@
     // links inside arrangeable blocks do nothing while editing
     box.addEventListener('click', (e) => { if (e.target.closest('a') && !e.target.closest('.le-ctl')) e.preventDefault(); }, true);
   }
+  }
 
   // ---------- toolbar actions ----------
   bar.addEventListener('click', async (e) => {
     const act = e.target.closest('[data-act]')?.dataset.act;
+    if (act === 'edit') { startEditing(); return; }
     if (act === 'tray') { tray.classList.toggle('is-open'); if (tray.classList.contains('is-open')) fillTray(); }
     if (act === 'reset') { if (!dirty || confirm('Discard your unsaved layout changes?')) { dirty = false; location.reload(); } }
     if (act === 'save') {

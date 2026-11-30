@@ -126,7 +126,7 @@
   }
   </script>
 </head>
-<body class="page-home">
+<body class="page-home" id="top">
 
   <!-- Custom Cursor -->
   <div class="cursor" id="cursor">
@@ -237,15 +237,44 @@
     <div class="intro-inner">
       <span class="intro-pill">Introduction</span>
       <div class="intro-body">
-        <p class="intro-text js-reveal">
-          We have produced photography and film for hotels, resorts and destinations for more than a decade. Our founders met working at Fairmont Chateau Lake Louise, so we understand how a property runs, how guests move through it, and what a marketing team needs from an asset library. We don't bring a house style. Every project starts from the property: its architecture, its light and its guest experience.
-        </p>
+        <h2 class="section-heading intro-heading js-reveal">Everything your property needs, in one production</h2>
+        <p class="intro-lead js-reveal-fade">Photography and film for luxury hotels and resorts, planned around every channel you sell through. Strategy, styling, casting, hair and makeup, photography and video, all in-house. One team, one shoot, a brand asset library that lasts.</p>
         <dl class="intro-facts intro-facts--4 js-reveal-fade">
           <div><dt>Crew in</dt><dd>Vancouver, Los Angeles, Toronto, Montreal, London, Hong Kong</dd></div>
           <div><dt>Shooting</dt><dd>Worldwide</dd></div>
           <div><dt>In-house</dt><dd>Creative, styling, casting, hair and makeup, photo, video, post</dd></div>
           <div><dt>Approved vendor</dt><dd><a href="approved-vendor/">Fairmont, Hilton</a></dd></div>
         </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- In-house, A to Z -->
+  <section class="inhouse" aria-labelledby="inhouse-h">
+    <div class="inhouse-head js-reveal-fade">
+      <span class="section-label">In-house, A to Z</span>
+      <h2 id="inhouse-h" class="section-heading">From strategy to final delivery, handled by our team</h2>
+    </div>
+    <div class="inhouse-grid">
+      <div class="inhouse-col js-reveal-up" style="--delay:0.00s">
+        <span class="inhouse-num">01</span>
+        <h3 class="inhouse-title">Strategy and creative</h3>
+        <ul class="inhouse-list"><li>Content strategy and asset planning</li><li>Creative direction and concept</li><li>Shot lists built to brand standards</li><li>Mood boards and treatments</li></ul>
+      </div>
+      <div class="inhouse-col js-reveal-up" style="--delay:0.06s">
+        <span class="inhouse-num">02</span>
+        <h3 class="inhouse-title">Pre-production</h3>
+        <ul class="inhouse-list"><li>Production and project management</li><li>Location scouting on property</li><li>Scheduling around occupancy and light</li><li>Casting and talent sourcing</li><li>Wardrobe, prop and food styling</li><li>Permits, insurance and logistics</li></ul>
+      </div>
+      <div class="inhouse-col js-reveal-up" style="--delay:0.12s">
+        <span class="inhouse-num">03</span>
+        <h3 class="inhouse-title">Production</h3>
+        <ul class="inhouse-list"><li>Architectural and interior photography</li><li>Lifestyle photography</li><li>Video and brand films</li><li>Drone and aerial</li><li>Hair and makeup</li><li>Crew, assistants and craft services</li></ul>
+      </div>
+      <div class="inhouse-col js-reveal-up" style="--delay:0.18s">
+        <span class="inhouse-num">04</span>
+        <h3 class="inhouse-title">Post-production and delivery</h3>
+        <ul class="inhouse-list"><li>Editing and retouching</li><li>Colour grading</li><li>Video editing and social cutdowns</li><li>Licensing and usage</li><li>Organized asset library delivery</li></ul>
       </div>
     </div>
   </section>
@@ -469,68 +498,56 @@
     </div>
   </section>
 
-  <!-- Contact -->
-  <section class="contact-block" id="contact">
-    <span class="contact-pill js-reveal-fade">Contact</span>
-    <h2 class="contact-title js-reveal">Planning a hotel shoot?<br>Tell us about the property.</h2>
-    <div class="contact-side js-reveal-fade">
-      <p>Send the property, location, rough dates and what you need: photography, video or both. We'll reply within <!-- TODO: response time --><span class="todo">[TODO: response time]</span>.</p>
-      <a href="mailto:aaron@citizennorth.co?subject=New%20project%3A%20%5Bproperty%20name%5D" class="btn btn--dark">Start a project</a>
-    </div>
-  </section>
 
-  <!-- Footer (identical on every page) -->
-  <footer class="footer-v2">
-    <!-- TODO: newsletter sign-up removed until it is connected to a mailing list -->
-    <div class="fv2-columns fv2-columns--5">
-      <div class="fv2-col fv2-col--brand">
-        <a href="./" class="fv2-brand">Citizen North</a>
-        <p class="fv2-entity">Citizen North is a luxury hospitality production company. We produce photography and film for hotels and resorts, with every part of the production in-house. Approved vendor for Fairmont and Hilton.</p>
+  <!-- Footer (identical on every page): close-type on the red band, then the dark directory -->
+  <footer class="closing" id="contact">
+    <div class="closing__cta">
+      <p class="closing__label">Contact</p>
+      <h2 class="closing__title">Planning a hotel shoot?<br>Tell us about the property.</h2>
+      <p class="closing__line">Send the property, location, rough dates and what you need: photography, video or both.</p>
+      <div class="closing__actions">
+        <a href="contact/" class="closing__btn">Start a project<span aria-hidden="true">&rarr;</span></a>
+        <a href="mailto:aaron@citizennorth.co?subject=New%20project%3A%20%5Bproperty%20name%5D" class="closing__mail">aaron@citizennorth.co</a>
       </div>
-      <div class="fv2-col">
-        <h3 class="fv2-col-title">Services</h3>
-        <div class="fv2-col-divider"></div>
-        <a href="services/hotel-photography/">Hotel Photography</a>
-        <a href="services/hotel-lifestyle-photography/">Lifestyle Photography</a>
-        <a href="services/hotel-video-production/">Video Production</a>
-        <a href="services/hotel-campaign-production/">Full Production</a>
-        <a href="services/hotel-restaurant-photography/">Restaurant & Bar</a>
-        <a href="services/hotel-renovation-opening-photography/">Openings & Renovations</a>
+    </div>
+    <div class="closing__dir">
+      <div class="closing__brand">
+        <a href="./" class="closing__name">Citizen North</a>
+        <p class="closing__entity">Citizen North is a luxury hospitality production company. We produce photography and film for hotels and resorts, with every part of the production in-house. Approved vendor for Fairmont and Hilton.</p>
       </div>
-      <div class="fv2-col">
-        <h3 class="fv2-col-title">Company</h3>
-        <div class="fv2-col-divider"></div>
-        <a href="work/">Work</a>
-        <a href="about/">About</a>
-        <a href="approved-vendor/">Approved Vendor</a>
-        <a href="contact/">Contact</a>
-      </div>
-      <div class="fv2-col">
-        <h3 class="fv2-col-title">Locations</h3>
-        <div class="fv2-col-divider"></div>
-        <span>Vancouver</span>
-        <span>Los Angeles</span>
-        <span>Toronto</span>
-        <span>Montreal</span>
-        <span>London</span>
-        <span>Hong Kong</span>
-        <span>Worldwide</span>
-      </div>
-      <div class="fv2-col">
-        <h3 class="fv2-col-title">Follow</h3>
-        <div class="fv2-col-divider"></div>
+      <nav class="closing__col" aria-label="Services">
+        <p class="closing__label">Services</p>
+        <ul>
+          <li><a href="services/hotel-photography/">Hotel Photography</a></li>
+          <li><a href="services/hotel-lifestyle-photography/">Lifestyle Photography</a></li>
+          <li><a href="services/hotel-video-production/">Video Production</a></li>
+          <li><a href="services/hotel-campaign-production/">Full Production</a></li>
+          <li><a href="services/hotel-restaurant-photography/">Restaurant & Bar</a></li>
+          <li><a href="services/hotel-renovation-opening-photography/">Openings & Renovations</a></li>
+        </ul>
+      </nav>
+      <nav class="closing__col" aria-label="Company">
+        <p class="closing__label">Company</p>
+        <ul>
+          <li><a href="work/">Work</a></li>
+          <li><a href="about/">About</a></li>
+          <li><a href="approved-vendor/">Approved Vendor</a></li>
+          <li><a href="contact/">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="closing__col">
+        <p class="closing__label">Follow</p>
         <!-- TODO: Citizen North Instagram, LinkedIn, Vimeo URLs -->
-        <a href="mailto:aaron@citizennorth.co">aaron@citizennorth.co</a>
+        <ul>
+          <li><a href="mailto:aaron@citizennorth.co">Email</a></li>
+        </ul>
       </div>
     </div>
-    <div class="fv2-logo-row">
-      <span class="fv2-logo-text" aria-hidden="true">Citizen North</span>
-    </div>
-    <div class="fv2-bottom">
-      <div class="fv2-bottom-left">
-        <span>&copy; 2026 Citizen North Inc. All rights reserved.</span>
-        <!-- TODO: link Privacy Policy and Terms once those pages exist -->
-      </div>
+    <div class="closing__legal">
+      <span>&copy; 2026 Citizen North Inc. All rights reserved.</span>
+      <a href="approved-vendor/">Approved vendor for Fairmont and Hilton</a>
+      <!-- TODO: link Privacy Policy and Terms once those pages exist -->
+      <a href="#top" class="closing__top">Back to top<span aria-hidden="true">&uarr;</span></a>
     </div>
   </footer>
 

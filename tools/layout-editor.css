@@ -22,6 +22,8 @@
 .le-btn--primary:hover { background: #E6CE9C; }
 .le-btn:disabled { opacity: .4; cursor: default; }
 
+
+.le-bar--min { left: auto; padding: 8px; }
 .le-block { position: relative; outline: 1px dashed rgba(122,98,49,.45); outline-offset: 4px; cursor: grab; }
 .le-block:hover { outline: 2px solid #A8894F; }
 .le-dragging { opacity: .35; }
