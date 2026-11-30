@@ -23,8 +23,9 @@
   <link rel="icon" href="../images/citizen-north-logo.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Inter+Tight:wght@400;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../style.css">
+  <script>document.documentElement.classList.add('js')</script>
   <!-- TODO: add sameAs (Citizen North LinkedIn, Instagram, Vimeo URLs) to the Organization schema once the accounts are confirmed -->
   <script type="application/ld+json">
   {
@@ -70,172 +71,142 @@
   }
   </script>
 </head>
-<body class="page-light page-black" id="top">
+<body id="top">
 
-  <!-- Custom Cursor -->
-  <div class="cursor" id="cursor">
-    <span class="cursor-label">View</span>
-  </div>
-
-  <!-- Header -->
   <header class="header" id="header">
-    <div class="header-inner">
-      <a href="../" class="logo" id="logo">Citizen North</a>
-      <span class="header-page-pill">Work</span>
-      <div class="header-marquee" aria-hidden="true">
-        <div class="header-marquee-track">
-          <span>Approved vendor for Fairmont and Hilton</span>
-          <span class="marquee-dot">&bull;</span>
-          <span>Photography and film for luxury hotels</span>
-          <span class="marquee-dot">&bull;</span>
-          <span>Every production fully in-house: creative, styling, casting, hair and makeup, photo and video</span>
-          <span class="marquee-dot">&bull;</span>
-          <span>Approved vendor for Fairmont and Hilton</span>
-          <span class="marquee-dot">&bull;</span>
-          <span>Photography and film for luxury hotels</span>
-          <span class="marquee-dot">&bull;</span>
-          <span>Every production fully in-house: creative, styling, casting, hair and makeup, photo and video</span>
-          <span class="marquee-dot">&bull;</span>
-        </div>
-      </div>
-      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navOverlay">
-        <span class="nav-toggle-plus">+</span>
-        <span class="nav-toggle-label">Menu</span>
-      </button>
-    </div>
+    <a href="../" class="logo" aria-label="Citizen North, home"><span>Citizen</span><span>North</span></a>
+    <nav class="nav-main" aria-label="Main">
+      <a href="../work/" aria-current="page">Work</a>
+      <a href="../services/">Services</a>
+      <a href="../clients/">Clients</a>
+      <a href="../about/">About</a>
+      <a href="../contact/" class="btn btn--red">Start a project</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navOverlay">Menu</button>
   </header>
 
-  <!-- Nav Overlay -->
-  <nav class="nav-overlay" id="navOverlay" aria-label="Main">
-    <div class="nav-overlay-inner">
-      <div class="nav-grid">
-        <ul class="nav-list">
-        <li class="nav-item">
-          <div class="nav-link-clip">
-            <a href="../work/" class="nav-link" data-close-nav>Work</a>
-          </div>
-        </li>
-        <li class="nav-item">
-          <div class="nav-link-clip">
-            <a href="../services/" class="nav-link" data-close-nav>Services</a>
-          </div>
-        </li>
-        <li class="nav-item">
-          <div class="nav-link-clip">
-            <a href="../approved-vendor/" class="nav-link" data-close-nav>Approved Vendor</a>
-          </div>
-        </li>
-        <li class="nav-item">
-          <div class="nav-link-clip">
-            <a href="../about/" class="nav-link" data-close-nav>About</a>
-          </div>
-        </li>
-        </ul>
-        <div class="nav-side">
-          <p class="nav-side-title">Services</p>
-          <ul class="nav-sub">
-            <li><a href="../services/hotel-photography/" data-close-nav>Hotel Photography</a></li>
-            <li><a href="../services/hotel-lifestyle-photography/" data-close-nav>Lifestyle Photography</a></li>
-            <li><a href="../services/hotel-video-production/" data-close-nav>Video Production</a></li>
-            <li><a href="../services/hotel-campaign-production/" data-close-nav>Full Production</a></li>
-            <li><a href="../services/hotel-restaurant-photography/" data-close-nav>Restaurant & Bar</a></li>
-            <li><a href="../services/hotel-renovation-opening-photography/" data-close-nav>Openings & Renovations</a></li>
-          </ul>
-          <a href="../contact/" class="btn btn--light nav-cta" data-close-nav>Start a project</a>
-        </div>
-      </div>
-      <div class="nav-footer">
-        <span>Approved vendor for Fairmont and Hilton</span>
-        <!-- TODO: Citizen North Instagram, LinkedIn, Vimeo URLs -->
-      </div>
-    </div>
-  </nav>
+  <div class="nav-overlay" id="navOverlay">
+    <ul>
+      <li><a href="../work/">Work</a></li>
+      <li><a href="../services/">Services</a></li>
+      <li><a href="../clients/">Clients</a></li>
+      <li><a href="../about/">About</a></li>
+      <li><a href="../contact/">Contact</a></li>
+    </ul>
+    <p>Approved vendor for Fairmont and Hilton</p>
+    <!-- TODO: Citizen North Instagram, LinkedIn, Vimeo URLs -->
+  </div>
+  <main id="main">
 
   <section class="work-hero">
-    <h1 class="work-hero-title">
-      <span class="split-line"><span class="split-word">Hotel and resort photography</span></span>
-      <span class="split-line"><span class="split-word">and film portfolio</span></span>
-    </h1>
-    <p class="work-hero-sub">Selected productions for luxury hotels, resorts and tourism brands. Each project includes the brief, our approach and what we delivered.</p>
+    <h1 class="work-hero-title">Hotel and resort photography and film portfolio</h1>
+    <div class="work-hero-side">
+      <p class="work-hero-sub">Selected productions for luxury hotels, resorts and tourism brands. Each project includes the brief, our approach and what we delivered.</p>
+      <div class="work-filter-bar" role="group" aria-label="Filter projects">
+      <button type="button" class="work-filter is-active" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="work-filter" data-filter="hotels" aria-pressed="false">Hotels &amp; resorts</button>
+      <button type="button" class="work-filter" data-filter="video" aria-pressed="false">Video</button>
+      <button type="button" class="work-filter" data-filter="brands" aria-pressed="false">Brands</button>
+        <a class="work-filter" href="../clients/">Clients &rarr;</a>
+      </div>
+      <p class="work-filter-count" id="filterCount" aria-live="polite">5 projects</p>
+    </div>
   </section>
 
-  <div class="work-filter-bar">
-    <button class="work-filter is-active" data-filter="all">All</button>
-    <button class="work-filter" data-filter="hotels">Hotels &amp; resorts</button>
-    <button class="work-filter" data-filter="video">Video</button>
-    <button class="work-filter" data-filter="tourism">Tourism</button>
-    <button class="work-filter" data-filter="brands">Brands</button>
-    <span class="work-filter-count" id="filterCount">5 projects</span>
+  <div class="wk-grid" id="workGrid">
+    <article class="wk wk--lg" data-category="hotels">
+      <a href="../work/fairmont-mayakoba/" class="wk__media">
+        <img src="../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-suite-private-pool.webp" srcset="../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-suite-private-pool-800.webp 800w, ../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-suite-private-pool-1600.webp 1600w, ../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-suite-private-pool.webp 2400w" sizes="(max-width: 700px) 100vw, 60vw" alt="Private pool suite at Fairmont Mayakoba, Riviera Maya" width="2400" height="1459" fetchpriority="high">
+        <span class="corner corner--tl" aria-hidden="true"></span><span class="corner corner--tr" aria-hidden="true"></span><span class="corner corner--bl" aria-hidden="true"></span><span class="corner corner--br" aria-hidden="true"></span>
+        <div class="wk__top"><span><b>01</b> / 05</span><span>Architectural, aerial and lifestyle photography</span></div>
+        <div class="wk__bottom">
+          <div>
+            <h2 class="wk__title">Fairmont Mayakoba</h2>
+            <p class="wk__meta">Riviera Maya, Mexico &nbsp;/&nbsp; 2026</p>
+          </div>
+          <span class="btn btn--line on-photo">View project <span aria-hidden="true">&rarr;</span></span>
+        </div>
+      </a>
+    </article>
+    <article class="wk" data-category="hotels video">
+      <a href="../work/club-med-charlevoix/" class="wk__media">
+        <div class="wk__empty" aria-hidden="true"></div>
+        <span class="corner corner--tl" aria-hidden="true"></span><span class="corner corner--tr" aria-hidden="true"></span><span class="corner corner--bl" aria-hidden="true"></span><span class="corner corner--br" aria-hidden="true"></span>
+        <div class="wk__top"><span><b>02</b> / 05</span><span>Hotel photography and film</span></div>
+        <div class="wk__bottom">
+          <div>
+            <h2 class="wk__title">Club Med Charlevoix</h2>
+            <p class="wk__meta">Charlevoix, Quebec &nbsp;/&nbsp; 2024</p>
+          </div>
+          <span class="btn btn--line on-photo">View project <span aria-hidden="true">&rarr;</span></span>
+        </div>
+      </a>
+    </article>
+    <article class="wk" data-category="hotels">
+      <!-- TODO: case study -->
+      <div class="wk__media">
+        <img src="../images/sofitel-montreal/sofitel-montreal-golden-mile-restaurant-dining-room.webp" srcset="../images/sofitel-montreal/sofitel-montreal-golden-mile-restaurant-dining-room-800.webp 800w, ../images/sofitel-montreal/sofitel-montreal-golden-mile-restaurant-dining-room-1600.webp 1600w, ../images/sofitel-montreal/sofitel-montreal-golden-mile-restaurant-dining-room.webp 2400w" sizes="(max-width: 700px) 100vw, 60vw" alt="Restaurant dining room at Sofitel Montreal Golden Mile" width="2400" height="1601" fetchpriority="high">
+        <span class="corner corner--tl" aria-hidden="true"></span><span class="corner corner--tr" aria-hidden="true"></span><span class="corner corner--bl" aria-hidden="true"></span><span class="corner corner--br" aria-hidden="true"></span>
+        <div class="wk__top"><span><b>03</b> / 05</span><span>Hotel photography</span></div>
+        <div class="wk__bottom">
+          <div>
+            <h2 class="wk__title">Sofitel Golden Mile</h2>
+            <p class="wk__meta">Montreal, Quebec &nbsp;/&nbsp; 2024</p>
+          </div>
+          <span class="wk__soon">Case study coming</span>
+        </div>
+      </div>
+    </article>
+    <article class="wk" data-category="brands hotels">
+      <!-- TODO: case study -->
+      <div class="wk__media">
+        <img src="../images/azur-legacy/azur-legacy-collection-cocktail-bar-couple.webp" srcset="../images/azur-legacy/azur-legacy-collection-cocktail-bar-couple-800.webp 800w, ../images/azur-legacy/azur-legacy-collection-cocktail-bar-couple-1600.webp 1600w, ../images/azur-legacy/azur-legacy-collection-cocktail-bar-couple.webp 2400w" sizes="(max-width: 700px) 100vw, 60vw" alt="Couple sharing cocktails in a hotel bar, AZUR Legacy Collection" width="2400" height="1600" loading="lazy" decoding="async">
+        <span class="corner corner--tl" aria-hidden="true"></span><span class="corner corner--tr" aria-hidden="true"></span><span class="corner corner--bl" aria-hidden="true"></span><span class="corner corner--br" aria-hidden="true"></span>
+        <div class="wk__top"><span><b>04</b> / 05</span><span>Brand campaign for a boutique hotel group</span></div>
+        <div class="wk__bottom">
+          <div>
+            <h2 class="wk__title">AZUR Legacy Collection</h2>
+            <p class="wk__meta">Boutique hotel group &nbsp;/&nbsp; 2023</p>
+          </div>
+          <span class="wk__soon">Case study coming</span>
+        </div>
+      </div>
+    </article>
+    <article class="wk" data-category="hotels">
+      <!-- TODO: case study -->
+      <div class="wk__media">
+        <img src="../images/waldorf-astoria/waldorf-astoria-riviera-maya-beach-pool.webp" srcset="../images/waldorf-astoria/waldorf-astoria-riviera-maya-beach-pool-800.webp 800w, ../images/waldorf-astoria/waldorf-astoria-riviera-maya-beach-pool-1600.webp 1600w, ../images/waldorf-astoria/waldorf-astoria-riviera-maya-beach-pool.webp 2400w" sizes="(max-width: 700px) 100vw, 60vw" alt="Beachfront pool and palms at Waldorf Astoria Riviera Maya" width="2400" height="1600" loading="lazy" decoding="async">
+        <span class="corner corner--tl" aria-hidden="true"></span><span class="corner corner--tr" aria-hidden="true"></span><span class="corner corner--bl" aria-hidden="true"></span><span class="corner corner--br" aria-hidden="true"></span>
+        <div class="wk__top"><span><b>05</b> / 05</span><span>Luxury resort photography</span></div>
+        <div class="wk__bottom">
+          <div>
+            <h2 class="wk__title">Waldorf Astoria Riviera Maya</h2>
+            <p class="wk__meta">Riviera Maya, Mexico &nbsp;/&nbsp; 2023</p>
+          </div>
+          <span class="wk__soon">Case study coming</span>
+        </div>
+      </div>
+    </article>
   </div>
 
-  <div class="work-page-grid" id="workGrid">
-    <article class="work-page-item js-reveal-up" style="--delay:0.00s" data-category="hotels">
-      <a href="../work/fairmont-mayakoba/" class="work-page-thumb" role="img" aria-label="Private pool suite at Fairmont Mayakoba, Riviera Maya" style="background-image:url('../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-suite-private-pool.webp')">
-          <div class="work-hover"><span>View project</span></div>
-        </a>
-      <div class="work-page-info">
-        <h2 class="work-page-title">Fairmont Mayakoba, Riviera Maya</h2>
-        <p class="work-page-desc">Architectural, aerial and lifestyle photography</p>
-        <span class="work-page-year">2026</span>
-      </div>
-    </article>
-    <article class="work-page-item js-reveal-up" style="--delay:0.06s" data-category="hotels video">
-      <a href="../work/club-med-charlevoix/" class="work-page-thumb grad-1">
-          <div class="work-hover"><span>View project</span></div>
-        </a>
-      <div class="work-page-info">
-        <h2 class="work-page-title">Club Med Charlevoix, Quebec</h2>
-        <p class="work-page-desc">Hotel photography and film</p>
-        <span class="work-page-year">2024</span>
-      </div>
-    </article>
-    <article class="work-page-item js-reveal-up" style="--delay:0.00s" data-category="hotels">
-      <!-- TODO: case study -->
-      <div class="work-page-thumb" role="img" aria-label="Restaurant dining room at Sofitel Montreal Golden Mile" style="background-image:url('../images/sofitel-montreal/sofitel-montreal-golden-mile-restaurant-dining-room.webp')"></div>
-      <div class="work-page-info">
-        <h2 class="work-page-title">Sofitel Montreal Golden Mile, Montreal</h2>
-        <p class="work-page-desc">Hotel photography</p>
-        <span class="work-page-year">2024</span>
-      </div>
-    </article>
-    <article class="work-page-item js-reveal-up" style="--delay:0.06s" data-category="brands hotels">
-      <!-- TODO: case study -->
-      <div class="work-page-thumb" role="img" aria-label="Couple sharing cocktails in a hotel bar, AZUR Legacy Collection" style="background-image:url('../images/azur-legacy/azur-legacy-collection-cocktail-bar-couple.webp')"></div>
-      <div class="work-page-info">
-        <h2 class="work-page-title">AZUR Legacy Collection</h2>
-        <p class="work-page-desc">Brand campaign for a boutique hotel group</p>
-        <span class="work-page-year">2023</span>
-      </div>
-    </article>
-    <article class="work-page-item js-reveal-up" style="--delay:0.00s" data-category="hotels">
-      <!-- TODO: case study -->
-      <div class="work-page-thumb" role="img" aria-label="Beachfront pool and palms at Waldorf Astoria Riviera Maya" style="background-image:url('../images/waldorf-astoria/waldorf-astoria-riviera-maya-beach-pool.webp')"></div>
-      <div class="work-page-info">
-        <h2 class="work-page-title">Waldorf Astoria Riviera Maya, Mexico</h2>
-        <p class="work-page-desc">Luxury resort photography</p>
-        <span class="work-page-year">2023</span>
-      </div>
-    </article>
-  </div>
+  </main>
 
-  <!-- Footer (identical on every page): close-type on the red band, then the dark directory -->
-  <footer class="closing" id="contact">
-    <div class="closing__cta">
-      <p class="closing__label">Contact</p>
-      <h2 class="closing__title">Planning a hotel shoot?<br>Tell us about the property.</h2>
-      <p class="closing__line">Send the property, location, rough dates and what you need: photography, video or both.</p>
-      <div class="closing__actions">
-        <a href="../contact/" class="closing__btn">Start a project<span aria-hidden="true">&rarr;</span></a>
-        <a href="mailto:aaron@citizennorth.co?subject=New%20project%3A%20%5Bproperty%20name%5D" class="closing__mail">aaron@citizennorth.co</a>
+  <footer class="footer" id="contact">
+    <div class="footer__cta">
+      <h2 class="footer__title">Planning a<br>hotel shoot<span>?</span></h2>
+      <div class="footer__cta-side">
+        <p>Tell us about the property, the location, rough dates and what you need: photography, video or both.</p>
+        <a href="mailto:aaron@citizennorth.co?subject=New%20project%3A%20%5Bproperty%20name%5D" class="footer__mail">aaron@citizennorth.co</a>
+        <a href="../contact/" class="btn btn--red">Start a project <span aria-hidden="true">&rarr;</span></a>
       </div>
     </div>
-    <div class="closing__dir">
-      <div class="closing__brand">
-        <a href="../" class="closing__name">Citizen North</a>
-        <p class="closing__entity">Citizen North is a luxury hospitality production company. We produce photography and film for hotels and resorts, with every part of the production in-house. Approved vendor for Fairmont and Hilton.</p>
+    <div class="footer__dir">
+      <div class="footer__brand">
+        <a href="../" class="logo"><span>Citizen</span><span>North</span></a>
+        <p>Citizen North is a luxury hospitality production company. We produce photography and film for hotels and resorts, with every part of the production in-house. Approved vendor for Fairmont and Hilton.</p>
       </div>
-      <nav class="closing__col" aria-label="Services">
-        <p class="closing__label">Services</p>
+      <nav class="footer__col" aria-label="Services">
+        <h2>Services</h2>
         <ul>
           <li><a href="../services/hotel-photography/">Hotel Photography</a></li>
           <li><a href="../services/hotel-lifestyle-photography/">Lifestyle Photography</a></li>
@@ -245,28 +216,30 @@
           <li><a href="../services/hotel-renovation-opening-photography/">Openings & Renovations</a></li>
         </ul>
       </nav>
-      <nav class="closing__col" aria-label="Company">
-        <p class="closing__label">Company</p>
+      <nav class="footer__col" aria-label="Company">
+        <h2>Navigate</h2>
         <ul>
+          <li><a href="../">Home</a></li>
           <li><a href="../work/">Work</a></li>
+          <li><a href="../clients/">Clients</a></li>
           <li><a href="../about/">About</a></li>
           <li><a href="../approved-vendor/">Approved Vendor</a></li>
           <li><a href="../contact/">Contact</a></li>
         </ul>
       </nav>
-      <div class="closing__col">
-        <p class="closing__label">Follow</p>
+      <div class="footer__col">
+        <h2>Follow</h2>
         <!-- TODO: Citizen North Instagram, LinkedIn, Vimeo URLs -->
         <ul>
           <li><a href="mailto:aaron@citizennorth.co">Email</a></li>
         </ul>
       </div>
     </div>
-    <div class="closing__legal">
-      <span>&copy; 2026 Citizen North Inc. All rights reserved.</span>
+    <div class="footer__legal">
+      <span>&copy; 2026 Citizen North Inc.</span>
       <a href="../approved-vendor/">Approved vendor for Fairmont and Hilton</a>
       <!-- TODO: link Privacy Policy and Terms once those pages exist -->
-      <a href="#top" class="closing__top">Back to top<span aria-hidden="true">&uarr;</span></a>
+      <a href="#top">Back to top &uarr;</a>
     </div>
   </footer>
 

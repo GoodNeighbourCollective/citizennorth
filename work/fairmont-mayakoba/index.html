@@ -23,8 +23,9 @@
   <link rel="icon" href="../../images/citizen-north-logo.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Inter+Tight:wght@400;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../style.css">
+  <script>document.documentElement.classList.add('js')</script>
   <!-- TODO: add sameAs (Citizen North LinkedIn, Instagram, Vimeo URLs) to the Organization schema once the accounts are confirmed -->
   <script type="application/ld+json">
   {
@@ -98,83 +99,30 @@
 </head>
 <body class="page-paper" id="top">
 
-  <!-- Custom Cursor -->
-  <div class="cursor" id="cursor">
-    <span class="cursor-label">View</span>
-  </div>
-
-  <!-- Header -->
   <header class="header" id="header">
-    <div class="header-inner">
-      <a href="../../" class="logo" id="logo">Citizen North</a>
-      <div class="header-marquee" aria-hidden="true">
-        <div class="header-marquee-track">
-          <span>Approved vendor for Fairmont and Hilton</span>
-          <span class="marquee-dot">&bull;</span>
-          <span>Photography and film for luxury hotels</span>
-          <span class="marquee-dot">&bull;</span>
-          <span>Every production fully in-house: creative, styling, casting, hair and makeup, photo and video</span>
-          <span class="marquee-dot">&bull;</span>
-          <span>Approved vendor for Fairmont and Hilton</span>
-          <span class="marquee-dot">&bull;</span>
-          <span>Photography and film for luxury hotels</span>
-          <span class="marquee-dot">&bull;</span>
-          <span>Every production fully in-house: creative, styling, casting, hair and makeup, photo and video</span>
-          <span class="marquee-dot">&bull;</span>
-        </div>
-      </div>
-      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navOverlay">
-        <span class="nav-toggle-plus">+</span>
-        <span class="nav-toggle-label">Menu</span>
-      </button>
-    </div>
+    <a href="../../" class="logo" aria-label="Citizen North, home"><span>Citizen</span><span>North</span></a>
+    <nav class="nav-main" aria-label="Main">
+      <a href="../../work/">Work</a>
+      <a href="../../services/">Services</a>
+      <a href="../../clients/">Clients</a>
+      <a href="../../about/">About</a>
+      <a href="../../contact/" class="btn btn--red">Start a project</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navOverlay">Menu</button>
   </header>
 
-  <!-- Nav Overlay -->
-  <nav class="nav-overlay" id="navOverlay" aria-label="Main">
-    <div class="nav-overlay-inner">
-      <div class="nav-grid">
-        <ul class="nav-list">
-        <li class="nav-item">
-          <div class="nav-link-clip">
-            <a href="../../work/" class="nav-link" data-close-nav>Work</a>
-          </div>
-        </li>
-        <li class="nav-item">
-          <div class="nav-link-clip">
-            <a href="../../services/" class="nav-link" data-close-nav>Services</a>
-          </div>
-        </li>
-        <li class="nav-item">
-          <div class="nav-link-clip">
-            <a href="../../approved-vendor/" class="nav-link" data-close-nav>Approved Vendor</a>
-          </div>
-        </li>
-        <li class="nav-item">
-          <div class="nav-link-clip">
-            <a href="../../about/" class="nav-link" data-close-nav>About</a>
-          </div>
-        </li>
-        </ul>
-        <div class="nav-side">
-          <p class="nav-side-title">Services</p>
-          <ul class="nav-sub">
-            <li><a href="../../services/hotel-photography/" data-close-nav>Hotel Photography</a></li>
-            <li><a href="../../services/hotel-lifestyle-photography/" data-close-nav>Lifestyle Photography</a></li>
-            <li><a href="../../services/hotel-video-production/" data-close-nav>Video Production</a></li>
-            <li><a href="../../services/hotel-campaign-production/" data-close-nav>Full Production</a></li>
-            <li><a href="../../services/hotel-restaurant-photography/" data-close-nav>Restaurant & Bar</a></li>
-            <li><a href="../../services/hotel-renovation-opening-photography/" data-close-nav>Openings & Renovations</a></li>
-          </ul>
-          <a href="../../contact/" class="btn btn--light nav-cta" data-close-nav>Start a project</a>
-        </div>
-      </div>
-      <div class="nav-footer">
-        <span>Approved vendor for Fairmont and Hilton</span>
-        <!-- TODO: Citizen North Instagram, LinkedIn, Vimeo URLs -->
-      </div>
-    </div>
-  </nav>
+  <div class="nav-overlay" id="navOverlay">
+    <ul>
+      <li><a href="../../work/">Work</a></li>
+      <li><a href="../../services/">Services</a></li>
+      <li><a href="../../clients/">Clients</a></li>
+      <li><a href="../../about/">About</a></li>
+      <li><a href="../../contact/">Contact</a></li>
+    </ul>
+    <p>Approved vendor for Fairmont and Hilton</p>
+    <!-- TODO: Citizen North Instagram, LinkedIn, Vimeo URLs -->
+  </div>
+  <main id="main">
 
   <section class="project-hero">
     <div class="project-hero-bg" role="img" aria-label="Main pool at Fairmont Mayakoba, Riviera Maya, framed by jungle" style="background-image:url('../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-main-pool.webp')"></div>
@@ -201,7 +149,7 @@
 
     <!-- block:img-penthouse-villa-aerial -->
     <figure class="lb-item js-reveal-up" data-block="img-penthouse-villa-aerial" data-size="full">
-      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-penthouse-villa-aerial.webp" alt="Aerial view of a penthouse villa with private pool in the jungle canopy at Fairmont Mayakoba, Riviera Maya" width="2400" height="1353" loading="lazy" decoding="async">
+      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-penthouse-villa-aerial.webp" srcset="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-penthouse-villa-aerial-800.webp 800w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-penthouse-villa-aerial-1600.webp 1600w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-penthouse-villa-aerial.webp 2400w" sizes="(max-width: 700px) 100vw, 60vw" alt="Aerial view of a penthouse villa with private pool in the jungle canopy at Fairmont Mayakoba, Riviera Maya" width="2400" height="1353" loading="lazy" decoding="async">
     </figure>
 
     <!-- block:text-brief -->
@@ -219,12 +167,12 @@
 
     <!-- block:img-penthouse-exterior-twilight -->
     <figure class="lb-item js-reveal-up" data-block="img-penthouse-exterior-twilight" data-size="half">
-      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-penthouse-exterior-twilight.webp" alt="Penthouse exterior at twilight with lit living spaces and rooftop pool, Fairmont Mayakoba" width="2000" height="1124" loading="lazy" decoding="async">
+      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-penthouse-exterior-twilight.webp" srcset="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-penthouse-exterior-twilight-800.webp 800w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-penthouse-exterior-twilight-1600.webp 1600w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-penthouse-exterior-twilight.webp 2000w" sizes="(max-width: 700px) 100vw, 60vw" alt="Penthouse exterior at twilight with lit living spaces and rooftop pool, Fairmont Mayakoba" width="2000" height="1124" loading="lazy" decoding="async">
     </figure>
 
     <!-- block:img-lobby -->
     <figure class="lb-item js-reveal-up" data-block="img-lobby" data-size="half">
-      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-lobby.webp" alt="Open-air lobby with exposed timber beams, rocking chairs and garden views, Fairmont Mayakoba" width="2000" height="1342" loading="lazy" decoding="async">
+      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-lobby.webp" srcset="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-lobby-800.webp 800w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-lobby-1600.webp 1600w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-lobby.webp 2000w" sizes="(max-width: 700px) 100vw, 60vw" alt="Open-air lobby with exposed timber beams, rocking chairs and garden views, Fairmont Mayakoba" width="2000" height="1342" loading="lazy" decoding="async">
     </figure>
 
     <!-- block:text-approach -->
@@ -242,7 +190,7 @@
 
     <!-- block:img-rooftop-terrace-plunge-pool -->
     <figure class="lb-item js-reveal-up" data-block="img-rooftop-terrace-plunge-pool" data-size="full">
-      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-rooftop-terrace-plunge-pool.webp" alt="Rooftop terrace with timber pergola, lounge seating and plunge pool, Fairmont Mayakoba" width="2000" height="1335" loading="lazy" decoding="async">
+      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-rooftop-terrace-plunge-pool.webp" srcset="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-rooftop-terrace-plunge-pool-800.webp 800w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-rooftop-terrace-plunge-pool-1600.webp 1600w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-rooftop-terrace-plunge-pool.webp 2000w" sizes="(max-width: 700px) 100vw, 60vw" alt="Rooftop terrace with timber pergola, lounge seating and plunge pool, Fairmont Mayakoba" width="2000" height="1335" loading="lazy" decoding="async">
     </figure>
 
     <!-- block:text-delivered -->
@@ -260,67 +208,67 @@
 
     <!-- block:img-villa-living-room -->
     <figure class="lb-item js-reveal-up" data-block="img-villa-living-room" data-size="half">
-      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-villa-living-room.webp" alt="Villa living room with stone walls opening to a terrace and private pool, Fairmont Mayakoba" width="2000" height="1342" loading="lazy" decoding="async">
+      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-villa-living-room.webp" srcset="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-villa-living-room-800.webp 800w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-villa-living-room-1600.webp 1600w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-villa-living-room.webp 2000w" sizes="(max-width: 700px) 100vw, 60vw" alt="Villa living room with stone walls opening to a terrace and private pool, Fairmont Mayakoba" width="2000" height="1342" loading="lazy" decoding="async">
     </figure>
 
     <!-- block:img-suite-bedroom-plunge-pool -->
     <figure class="lb-item js-reveal-up" data-block="img-suite-bedroom-plunge-pool" data-size="half">
-      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-suite-bedroom-plunge-pool.webp" alt="Suite bedroom with floor-to-ceiling windows onto a plunge pool and garden, Fairmont Mayakoba" width="2000" height="1333" loading="lazy" decoding="async">
+      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-suite-bedroom-plunge-pool.webp" srcset="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-suite-bedroom-plunge-pool-800.webp 800w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-suite-bedroom-plunge-pool-1600.webp 1600w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-suite-bedroom-plunge-pool.webp 2000w" sizes="(max-width: 700px) 100vw, 60vw" alt="Suite bedroom with floor-to-ceiling windows onto a plunge pool and garden, Fairmont Mayakoba" width="2000" height="1333" loading="lazy" decoding="async">
     </figure>
 
     <!-- block:img-balcony-sunset-view -->
     <figure class="lb-item js-reveal-up" data-block="img-balcony-sunset-view" data-size="full">
-      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-balcony-sunset-view.webp" alt="Sunset from a balcony over the resort pools and jungle canopy, Fairmont Mayakoba" width="2000" height="1331" loading="lazy" decoding="async">
+      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-balcony-sunset-view.webp" srcset="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-balcony-sunset-view-800.webp 800w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-balcony-sunset-view-1600.webp 1600w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-balcony-sunset-view.webp 2000w" sizes="(max-width: 700px) 100vw, 60vw" alt="Sunset from a balcony over the resort pools and jungle canopy, Fairmont Mayakoba" width="2000" height="1331" loading="lazy" decoding="async">
     </figure>
 
     <!-- block:img-penthouse-dining-room -->
     <figure class="lb-item js-reveal-up" data-block="img-penthouse-dining-room" data-size="half">
-      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-penthouse-dining-room.webp" alt="Penthouse dining room with stone-top table, pendant lights and timber ceiling, Fairmont Mayakoba" width="2000" height="1333" loading="lazy" decoding="async">
+      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-penthouse-dining-room.webp" srcset="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-penthouse-dining-room-800.webp 800w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-penthouse-dining-room-1600.webp 1600w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-penthouse-dining-room.webp 2000w" sizes="(max-width: 700px) 100vw, 60vw" alt="Penthouse dining room with stone-top table, pendant lights and timber ceiling, Fairmont Mayakoba" width="2000" height="1333" loading="lazy" decoding="async">
     </figure>
 
     <!-- block:img-dining-room-marble-table -->
     <figure class="lb-item js-reveal-up" data-block="img-dining-room-marble-table" data-size="half">
-      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-dining-room-marble-table.webp" alt="Dining space with green marble table and copper leaf chandelier, Fairmont Mayakoba" width="2000" height="1333" loading="lazy" decoding="async">
+      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-dining-room-marble-table.webp" srcset="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-dining-room-marble-table-800.webp 800w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-dining-room-marble-table-1600.webp 1600w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-dining-room-marble-table.webp 2000w" sizes="(max-width: 700px) 100vw, 60vw" alt="Dining space with green marble table and copper leaf chandelier, Fairmont Mayakoba" width="2000" height="1333" loading="lazy" decoding="async">
     </figure>
 
     <!-- block:img-outdoor-terrace-golden-hour -->
     <figure class="lb-item js-reveal-up" data-block="img-outdoor-terrace-golden-hour" data-size="full">
-      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-outdoor-terrace-golden-hour.webp" alt="Outdoor terrace with stone columns and teak dining set at golden hour, Fairmont Mayakoba" width="2000" height="1342" loading="lazy" decoding="async">
+      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-outdoor-terrace-golden-hour.webp" srcset="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-outdoor-terrace-golden-hour-800.webp 800w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-outdoor-terrace-golden-hour-1600.webp 1600w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-outdoor-terrace-golden-hour.webp 2000w" sizes="(max-width: 700px) 100vw, 60vw" alt="Outdoor terrace with stone columns and teak dining set at golden hour, Fairmont Mayakoba" width="2000" height="1342" loading="lazy" decoding="async">
     </figure>
 
     <!-- block:img-deluxe-room -->
     <figure class="lb-item js-reveal-up" data-block="img-deluxe-room" data-size="half">
-      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-deluxe-room.webp" alt="Deluxe guest room with wood headboard, ceiling fan and balcony, Fairmont Mayakoba" width="2000" height="1333" loading="lazy" decoding="async">
+      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-deluxe-room.webp" srcset="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-deluxe-room-800.webp 800w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-deluxe-room-1600.webp 1600w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-deluxe-room.webp 2000w" sizes="(max-width: 700px) 100vw, 60vw" alt="Deluxe guest room with wood headboard, ceiling fan and balcony, Fairmont Mayakoba" width="2000" height="1333" loading="lazy" decoding="async">
     </figure>
 
     <!-- block:img-double-guest-room -->
     <figure class="lb-item js-reveal-up" data-block="img-double-guest-room" data-size="half">
-      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-double-guest-room.webp" alt="Double guest room with marble floors and garden balcony, Fairmont Mayakoba" width="2000" height="1332" loading="lazy" decoding="async">
+      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-double-guest-room.webp" srcset="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-double-guest-room-800.webp 800w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-double-guest-room-1600.webp 1600w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-double-guest-room.webp 2000w" sizes="(max-width: 700px) 100vw, 60vw" alt="Double guest room with marble floors and garden balcony, Fairmont Mayakoba" width="2000" height="1332" loading="lazy" decoding="async">
     </figure>
 
     <!-- block:img-pool-lounge -->
     <figure class="lb-item js-reveal-up" data-block="img-pool-lounge" data-size="half">
-      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-pool-lounge.webp" alt="Outdoor lounge with white cushioned seating beside a private pool, Fairmont Mayakoba" width="2000" height="1342" loading="lazy" decoding="async">
+      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-pool-lounge.webp" srcset="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-pool-lounge-800.webp 800w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-pool-lounge-1600.webp 1600w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-pool-lounge.webp 2000w" sizes="(max-width: 700px) 100vw, 60vw" alt="Outdoor lounge with white cushioned seating beside a private pool, Fairmont Mayakoba" width="2000" height="1342" loading="lazy" decoding="async">
     </figure>
 
     <!-- block:img-penthouse-living-room-jungle-view -->
     <figure class="lb-item js-reveal-up" data-block="img-penthouse-living-room-jungle-view" data-size="half">
-      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-penthouse-living-room-jungle-view.webp" alt="Penthouse living room with panoramic jungle views and teak furniture, Fairmont Mayakoba" width="2000" height="1333" loading="lazy" decoding="async">
+      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-penthouse-living-room-jungle-view.webp" srcset="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-penthouse-living-room-jungle-view-800.webp 800w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-penthouse-living-room-jungle-view-1600.webp 1600w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-penthouse-living-room-jungle-view.webp 2000w" sizes="(max-width: 700px) 100vw, 60vw" alt="Penthouse living room with panoramic jungle views and teak furniture, Fairmont Mayakoba" width="2000" height="1333" loading="lazy" decoding="async">
     </figure>
 
     <!-- block:img-private-pool-suite-garden -->
     <figure class="lb-item js-reveal-up" data-block="img-private-pool-suite-garden" data-size="full">
-      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-private-pool-suite-garden.webp" alt="Private pool suite in a secluded tropical garden, Fairmont Mayakoba" width="2400" height="1349" loading="lazy" decoding="async">
+      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-private-pool-suite-garden.webp" srcset="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-private-pool-suite-garden-800.webp 800w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-private-pool-suite-garden-1600.webp 1600w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-private-pool-suite-garden.webp 2400w" sizes="(max-width: 700px) 100vw, 60vw" alt="Private pool suite in a secluded tropical garden, Fairmont Mayakoba" width="2400" height="1349" loading="lazy" decoding="async">
     </figure>
 
     <!-- block:img-bedroom-jungle-view -->
     <figure class="lb-item js-reveal-up" data-block="img-bedroom-jungle-view" data-size="half">
-      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-bedroom-jungle-view.webp" alt="Bedroom with louvred headboard, armchair and jungle views, Fairmont Mayakoba" width="2000" height="1333" loading="lazy" decoding="async">
+      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-bedroom-jungle-view.webp" srcset="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-bedroom-jungle-view-800.webp 800w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-bedroom-jungle-view-1600.webp 1600w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-bedroom-jungle-view.webp 2000w" sizes="(max-width: 700px) 100vw, 60vw" alt="Bedroom with louvred headboard, armchair and jungle views, Fairmont Mayakoba" width="2000" height="1333" loading="lazy" decoding="async">
     </figure>
 
     <!-- block:img-guest-room -->
     <figure class="lb-item js-reveal-up" data-block="img-guest-room" data-size="half">
-      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-guest-room.webp" alt="Guest room with natural materials and a tropical garden outlook, Fairmont Mayakoba" width="2400" height="1600" loading="lazy" decoding="async">
+      <img src="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-guest-room.webp" srcset="../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-guest-room-800.webp 800w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-guest-room-1600.webp 1600w, ../../images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-guest-room.webp 2400w" sizes="(max-width: 700px) 100vw, 60vw" alt="Guest room with natural materials and a tropical garden outlook, Fairmont Mayakoba" width="2400" height="1600" loading="lazy" decoding="async">
     </figure>
     </div>
     <!-- /layout:fairmont-mayakoba -->
@@ -349,24 +297,24 @@
     </a>
   </div>
 
-  <!-- Footer (identical on every page): close-type on the red band, then the dark directory -->
-  <footer class="closing" id="contact">
-    <div class="closing__cta">
-      <p class="closing__label">Contact</p>
-      <h2 class="closing__title">Planning a hotel shoot?<br>Tell us about the property.</h2>
-      <p class="closing__line">Send the property, location, rough dates and what you need: photography, video or both.</p>
-      <div class="closing__actions">
-        <a href="../../contact/" class="closing__btn">Start a project<span aria-hidden="true">&rarr;</span></a>
-        <a href="mailto:aaron@citizennorth.co?subject=New%20project%3A%20%5Bproperty%20name%5D" class="closing__mail">aaron@citizennorth.co</a>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="footer__cta">
+      <h2 class="footer__title">Planning a<br>hotel shoot<span>?</span></h2>
+      <div class="footer__cta-side">
+        <p>Tell us about the property, the location, rough dates and what you need: photography, video or both.</p>
+        <a href="mailto:aaron@citizennorth.co?subject=New%20project%3A%20%5Bproperty%20name%5D" class="footer__mail">aaron@citizennorth.co</a>
+        <a href="../../contact/" class="btn btn--red">Start a project <span aria-hidden="true">&rarr;</span></a>
       </div>
     </div>
-    <div class="closing__dir">
-      <div class="closing__brand">
-        <a href="../../" class="closing__name">Citizen North</a>
-        <p class="closing__entity">Citizen North is a luxury hospitality production company. We produce photography and film for hotels and resorts, with every part of the production in-house. Approved vendor for Fairmont and Hilton.</p>
+    <div class="footer__dir">
+      <div class="footer__brand">
+        <a href="../../" class="logo"><span>Citizen</span><span>North</span></a>
+        <p>Citizen North is a luxury hospitality production company. We produce photography and film for hotels and resorts, with every part of the production in-house. Approved vendor for Fairmont and Hilton.</p>
       </div>
-      <nav class="closing__col" aria-label="Services">
-        <p class="closing__label">Services</p>
+      <nav class="footer__col" aria-label="Services">
+        <h2>Services</h2>
         <ul>
           <li><a href="../../services/hotel-photography/">Hotel Photography</a></li>
           <li><a href="../../services/hotel-lifestyle-photography/">Lifestyle Photography</a></li>
@@ -376,28 +324,30 @@
           <li><a href="../../services/hotel-renovation-opening-photography/">Openings & Renovations</a></li>
         </ul>
       </nav>
-      <nav class="closing__col" aria-label="Company">
-        <p class="closing__label">Company</p>
+      <nav class="footer__col" aria-label="Company">
+        <h2>Navigate</h2>
         <ul>
+          <li><a href="../../">Home</a></li>
           <li><a href="../../work/">Work</a></li>
+          <li><a href="../../clients/">Clients</a></li>
           <li><a href="../../about/">About</a></li>
           <li><a href="../../approved-vendor/">Approved Vendor</a></li>
           <li><a href="../../contact/">Contact</a></li>
         </ul>
       </nav>
-      <div class="closing__col">
-        <p class="closing__label">Follow</p>
+      <div class="footer__col">
+        <h2>Follow</h2>
         <!-- TODO: Citizen North Instagram, LinkedIn, Vimeo URLs -->
         <ul>
           <li><a href="mailto:aaron@citizennorth.co">Email</a></li>
         </ul>
       </div>
     </div>
-    <div class="closing__legal">
-      <span>&copy; 2026 Citizen North Inc. All rights reserved.</span>
+    <div class="footer__legal">
+      <span>&copy; 2026 Citizen North Inc.</span>
       <a href="../../approved-vendor/">Approved vendor for Fairmont and Hilton</a>
       <!-- TODO: link Privacy Policy and Terms once those pages exist -->
-      <a href="#top" class="closing__top">Back to top<span aria-hidden="true">&uarr;</span></a>
+      <a href="#top">Back to top &uarr;</a>
     </div>
   </footer>
 
