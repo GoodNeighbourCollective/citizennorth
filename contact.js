@@ -10,7 +10,7 @@
     const rows = [
       ['Name', f.get('name')], ['Title', f.get('title')], ['Property or brand', f.get('property')],
       ['Email', f.get('email')], ['Phone', f.get('phone')], ['Location of property', f.get('location')],
-      ['Approximate dates', f.get('dates')], ['What we need', f.getAll('needs').join(', ')],
+      ['Approximate dates', f.get('dates')], ['Budget', f.get('budget')], ['What we need', f.getAll('needs').join(', ')],
     ].filter(([, v]) => v);
     const body = rows.map(([k, v]) => `${k}: ${v}`).join('\n') + '\n\n' + (f.get('message') || '');
     const subject = `New project: ${f.get('property') || 'property'}`;
