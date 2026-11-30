@@ -73,7 +73,8 @@
       feats.forEach((f, i) => {
         const next = feats[i + 1];
         let p = 0;
-        if (next) p = Math.min(1, Math.max(0, (vh - next.getBoundingClientRect().top) / (vh - top)));
+        /* recede fast: fully shrunk and dimmed once the next card has risen about a fifth of the screen */
+        if (next) p = Math.min(1, Math.max(0, (vh - next.getBoundingClientRect().top) / (vh * 0.18)));
         medias[i].style.setProperty('--s', (1 - 0.08 * p).toFixed(4));
         medias[i].style.setProperty('--dim', (0.45 * p).toFixed(3));
       });
