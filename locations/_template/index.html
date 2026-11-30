@@ -103,7 +103,7 @@
   }
   </script>
 </head>
-<body class="page-text">
+<body class="page-text" id="top">
 
   <!-- Custom Cursor -->
   <div class="cursor" id="cursor">
@@ -238,67 +238,55 @@
     </div>
   </section>
 
-  <section class="contact-block">
-    <span class="contact-pill js-reveal-fade">Contact</span>
-    <h2 class="contact-title js-reveal">Planning a hotel shoot?<br>Tell us about the property.</h2>
-    <div class="contact-side js-reveal-fade">
-      <p>Send the property, location, rough dates and what you need: photography, video or both. We'll reply within <!-- TODO: response time --><span class="todo">[TODO: response time]</span>.</p>
-      <a href="../../contact/" class="btn btn--dark">Start a project</a>
+  <!-- Footer (identical on every page): close-type on the red band, then the dark directory -->
+  <footer class="closing" id="contact">
+    <div class="closing__cta">
+      <p class="closing__label">Contact</p>
+      <h2 class="closing__title">Planning a hotel shoot?<br>Tell us about the property.</h2>
+      <p class="closing__line">Send the property, location, rough dates and what you need: photography, video or both.</p>
+      <div class="closing__actions">
+        <a href="../../contact/" class="closing__btn">Start a project<span aria-hidden="true">&rarr;</span></a>
+        <a href="mailto:aaron@citizennorth.co?subject=New%20project%3A%20%5Bproperty%20name%5D" class="closing__mail">aaron@citizennorth.co</a>
+      </div>
     </div>
-  </section>
-
-  <!-- Footer (identical on every page) -->
-  <footer class="footer-v2">
-    <!-- TODO: newsletter sign-up removed until it is connected to a mailing list -->
-    <div class="fv2-columns fv2-columns--5">
-      <div class="fv2-col fv2-col--brand">
-        <a href="../../" class="fv2-brand">Citizen North</a>
-        <p class="fv2-entity">Citizen North is a luxury hospitality production company. We produce photography and film for hotels and resorts, with every part of the production in-house. Approved vendor for Fairmont and Hilton.</p>
+    <div class="closing__dir">
+      <div class="closing__brand">
+        <a href="../../" class="closing__name">Citizen North</a>
+        <p class="closing__entity">Citizen North is a luxury hospitality production company. We produce photography and film for hotels and resorts, with every part of the production in-house. Approved vendor for Fairmont and Hilton.</p>
       </div>
-      <div class="fv2-col">
-        <h3 class="fv2-col-title">Services</h3>
-        <div class="fv2-col-divider"></div>
-        <a href="../../services/hotel-photography/">Hotel Photography</a>
-        <a href="../../services/hotel-lifestyle-photography/">Lifestyle Photography</a>
-        <a href="../../services/hotel-video-production/">Video Production</a>
-        <a href="../../services/hotel-campaign-production/">Full Production</a>
-        <a href="../../services/hotel-restaurant-photography/">Restaurant & Bar</a>
-        <a href="../../services/hotel-renovation-opening-photography/">Openings & Renovations</a>
-      </div>
-      <div class="fv2-col">
-        <h3 class="fv2-col-title">Company</h3>
-        <div class="fv2-col-divider"></div>
-        <a href="../../work/">Work</a>
-        <a href="../../about/">About</a>
-        <a href="../../approved-vendor/">Approved Vendor</a>
-        <a href="../../contact/">Contact</a>
-      </div>
-      <div class="fv2-col">
-        <h3 class="fv2-col-title">Locations</h3>
-        <div class="fv2-col-divider"></div>
-        <span>Vancouver</span>
-        <span>Los Angeles</span>
-        <span>Toronto</span>
-        <span>Montreal</span>
-        <span>London</span>
-        <span>Hong Kong</span>
-        <span>Worldwide</span>
-      </div>
-      <div class="fv2-col">
-        <h3 class="fv2-col-title">Follow</h3>
-        <div class="fv2-col-divider"></div>
+      <nav class="closing__col" aria-label="Services">
+        <p class="closing__label">Services</p>
+        <ul>
+          <li><a href="../../services/hotel-photography/">Hotel Photography</a></li>
+          <li><a href="../../services/hotel-lifestyle-photography/">Lifestyle Photography</a></li>
+          <li><a href="../../services/hotel-video-production/">Video Production</a></li>
+          <li><a href="../../services/hotel-campaign-production/">Full Production</a></li>
+          <li><a href="../../services/hotel-restaurant-photography/">Restaurant & Bar</a></li>
+          <li><a href="../../services/hotel-renovation-opening-photography/">Openings & Renovations</a></li>
+        </ul>
+      </nav>
+      <nav class="closing__col" aria-label="Company">
+        <p class="closing__label">Company</p>
+        <ul>
+          <li><a href="../../work/">Work</a></li>
+          <li><a href="../../about/">About</a></li>
+          <li><a href="../../approved-vendor/">Approved Vendor</a></li>
+          <li><a href="../../contact/">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="closing__col">
+        <p class="closing__label">Follow</p>
         <!-- TODO: Citizen North Instagram, LinkedIn, Vimeo URLs -->
-        <a href="mailto:aaron@citizennorth.co">aaron@citizennorth.co</a>
+        <ul>
+          <li><a href="mailto:aaron@citizennorth.co">Email</a></li>
+        </ul>
       </div>
     </div>
-    <div class="fv2-logo-row">
-      <span class="fv2-logo-text" aria-hidden="true">Citizen North</span>
-    </div>
-    <div class="fv2-bottom">
-      <div class="fv2-bottom-left">
-        <span>&copy; 2026 Citizen North Inc. All rights reserved.</span>
-        <!-- TODO: link Privacy Policy and Terms once those pages exist -->
-      </div>
+    <div class="closing__legal">
+      <span>&copy; 2026 Citizen North Inc. All rights reserved.</span>
+      <a href="../../approved-vendor/">Approved vendor for Fairmont and Hilton</a>
+      <!-- TODO: link Privacy Policy and Terms once those pages exist -->
+      <a href="#top" class="closing__top">Back to top<span aria-hidden="true">&uarr;</span></a>
     </div>
   </footer>
 
