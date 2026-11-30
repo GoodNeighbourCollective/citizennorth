@@ -23,8 +23,9 @@
   <link rel="icon" href="images/citizen-north-logo.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Inter+Tight:wght@400;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
   <!-- TODO: add sameAs (Citizen North LinkedIn, Instagram, Vimeo URLs) to the Organization schema once the accounts are confirmed -->
   <script type="application/ld+json">
   {
@@ -126,322 +127,222 @@
   }
   </script>
 </head>
-<body class="page-home" id="top">
+<body id="top">
 
-  <!-- Custom Cursor -->
-  <div class="cursor" id="cursor">
-    <span class="cursor-label">View</span>
-  </div>
-
-  <!-- Header -->
   <header class="header" id="header">
-    <div class="header-inner">
-      <a href="./" class="logo" id="logo">Citizen North</a>
-      <div class="header-marquee" aria-hidden="true">
-        <div class="header-marquee-track">
-          <span>Approved vendor for Fairmont and Hilton</span>
-          <span class="marquee-dot">&bull;</span>
-          <span>Photography and film for luxury hotels</span>
-          <span class="marquee-dot">&bull;</span>
-          <span>Every production fully in-house: creative, styling, casting, hair and makeup, photo and video</span>
-          <span class="marquee-dot">&bull;</span>
-          <span>Approved vendor for Fairmont and Hilton</span>
-          <span class="marquee-dot">&bull;</span>
-          <span>Photography and film for luxury hotels</span>
-          <span class="marquee-dot">&bull;</span>
-          <span>Every production fully in-house: creative, styling, casting, hair and makeup, photo and video</span>
-          <span class="marquee-dot">&bull;</span>
-        </div>
-      </div>
-      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navOverlay">
-        <span class="nav-toggle-plus">+</span>
-        <span class="nav-toggle-label">Menu</span>
-      </button>
-    </div>
+    <a href="./" class="logo" aria-label="Citizen North, home"><span>Citizen</span><span>North</span></a>
+    <nav class="nav-main" aria-label="Main">
+      <a href="work/">Work</a>
+      <a href="services/">Services</a>
+      <a href="clients/">Clients</a>
+      <a href="about/">About</a>
+      <a href="contact/" class="btn btn--red">Start a project</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navOverlay">Menu</button>
   </header>
 
-  <!-- Nav Overlay -->
-  <nav class="nav-overlay" id="navOverlay" aria-label="Main">
-    <div class="nav-overlay-inner">
-      <div class="nav-grid">
-        <ul class="nav-list">
-        <li class="nav-item">
-          <div class="nav-link-clip">
-            <a href="work/" class="nav-link" data-close-nav>Work</a>
-          </div>
-        </li>
-        <li class="nav-item">
-          <div class="nav-link-clip">
-            <a href="services/" class="nav-link" data-close-nav>Services</a>
-          </div>
-        </li>
-        <li class="nav-item">
-          <div class="nav-link-clip">
-            <a href="approved-vendor/" class="nav-link" data-close-nav>Approved Vendor</a>
-          </div>
-        </li>
-        <li class="nav-item">
-          <div class="nav-link-clip">
-            <a href="about/" class="nav-link" data-close-nav>About</a>
-          </div>
-        </li>
-        </ul>
-        <div class="nav-side">
-          <p class="nav-side-title">Services</p>
-          <ul class="nav-sub">
-            <li><a href="services/hotel-photography/" data-close-nav>Hotel Photography</a></li>
-            <li><a href="services/hotel-lifestyle-photography/" data-close-nav>Lifestyle Photography</a></li>
-            <li><a href="services/hotel-video-production/" data-close-nav>Video Production</a></li>
-            <li><a href="services/hotel-campaign-production/" data-close-nav>Full Production</a></li>
-            <li><a href="services/hotel-restaurant-photography/" data-close-nav>Restaurant & Bar</a></li>
-            <li><a href="services/hotel-renovation-opening-photography/" data-close-nav>Openings & Renovations</a></li>
-          </ul>
-          <a href="contact/" class="btn btn--light nav-cta" data-close-nav>Start a project</a>
-        </div>
-      </div>
-      <div class="nav-footer">
-        <span>Approved vendor for Fairmont and Hilton</span>
-        <!-- TODO: Citizen North Instagram, LinkedIn, Vimeo URLs -->
-      </div>
-    </div>
-  </nav>
-
-  <!-- Hero -->
-  <section class="hero">
-    <img class="hero-img" src="images/hero/resort-infinity-pool-palms-ocean.webp" alt="Infinity pool lined with palms and sun loungers facing the ocean at a luxury resort" width="2400" height="1602" fetchpriority="high">
-    <div class="hero-content">
-      <h1 class="hero-heading">
-        <span class="split-line"><span class="split-word">Photography and film</span></span>
-        <span class="split-line"><span class="split-word">for luxury hotels and resorts</span></span>
-      </h1>
-      <div class="hero-sub">
-        <p>Citizen North is a hospitality production company. Creative direction, styling, casting, hair and makeup, photography and video: every part of your production handled in-house, by one team.</p>
-      </div>
-      <div class="hero-actions">
-        <a href="contact/" class="btn btn--light">Start a project</a>
-        <a href="work/" class="btn btn--ghost-light">See the work</a>
-      </div>
-      <p class="hero-proof"><a href="approved-vendor/">Approved vendor for Fairmont and Hilton</a></p>
-    </div>
-    <div class="hero-meta">
-      <span class="hero-location">Available for projects worldwide.</span>
-      <div class="hero-scroll">
-        <span>Scroll</span>
-        <div class="scroll-line"></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Intro -->
-  <section class="intro">
-    <div class="intro-inner">
-      <span class="intro-pill">Introduction</span>
-      <div class="intro-body">
-        <h2 class="section-heading intro-heading js-reveal">Everything your property needs, in one production</h2>
-        <p class="intro-lead js-reveal-fade">Photography and film for luxury hotels and resorts, planned around every channel you sell through. Strategy, styling, casting, hair and makeup, photography and video, all in-house. One team, one shoot, a brand asset library that lasts.</p>
-        <dl class="intro-facts intro-facts--4 js-reveal-fade">
-          <div><dt>Crew in</dt><dd>Vancouver, Los Angeles, Toronto, Montreal, London, Hong Kong</dd></div>
-          <div><dt>Shooting</dt><dd>Worldwide</dd></div>
-          <div><dt>In-house</dt><dd>Creative, styling, casting, hair and makeup, photo, video, post</dd></div>
-          <div><dt>Approved vendor</dt><dd><a href="approved-vendor/">Fairmont, Hilton</a></dd></div>
-        </dl>
-      </div>
-    </div>
-  </section>
-
-  <!-- In-house, A to Z -->
-  <section class="inhouse" aria-labelledby="inhouse-h">
-    <div class="inhouse-head js-reveal-fade">
-      <span class="section-label">In-house, A to Z</span>
-      <h2 id="inhouse-h" class="section-heading">From strategy to final delivery, handled by our team</h2>
-    </div>
-    <div class="inhouse-grid">
-      <div class="inhouse-col js-reveal-up" style="--delay:0.00s">
-        <span class="inhouse-num">01</span>
-        <h3 class="inhouse-title">Strategy and creative</h3>
-        <ul class="inhouse-list"><li>Content strategy and asset planning</li><li>Creative direction and concept</li><li>Shot lists built to brand standards</li><li>Mood boards and treatments</li></ul>
-      </div>
-      <div class="inhouse-col js-reveal-up" style="--delay:0.06s">
-        <span class="inhouse-num">02</span>
-        <h3 class="inhouse-title">Pre-production</h3>
-        <ul class="inhouse-list"><li>Production and project management</li><li>Location scouting on property</li><li>Scheduling around occupancy and light</li><li>Casting and talent sourcing</li><li>Wardrobe, prop and food styling</li><li>Permits, insurance and logistics</li></ul>
-      </div>
-      <div class="inhouse-col js-reveal-up" style="--delay:0.12s">
-        <span class="inhouse-num">03</span>
-        <h3 class="inhouse-title">Production</h3>
-        <ul class="inhouse-list"><li>Architectural and interior photography</li><li>Lifestyle photography</li><li>Video and brand films</li><li>Drone and aerial</li><li>Hair and makeup</li><li>Crew, assistants and craft services</li></ul>
-      </div>
-      <div class="inhouse-col js-reveal-up" style="--delay:0.18s">
-        <span class="inhouse-num">04</span>
-        <h3 class="inhouse-title">Post-production and delivery</h3>
-        <ul class="inhouse-list"><li>Editing and retouching</li><li>Colour grading</li><li>Video editing and social cutdowns</li><li>Licensing and usage</li><li>Organized asset library delivery</li></ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- Work -->
-  <section class="work" id="work">
-    <div class="work-header js-reveal-fade">
-      <div class="section-head">
-        <span class="section-label">Selected work</span>
-        <h2 class="section-heading">Hotel and resort photography and film</h2>
-      </div>
-      <a href="work/" class="pill-btn">See all projects</a>
-    </div>
-    <!-- layout:home-work: arrange with the layout editor (npm run layout). -->
-    <div class="work-grid" data-layout="home-work" data-sizes="full,large,half,medium,third">
-      <!-- block:work-fairmont -->
-      <article class="work-item js-reveal-up" data-block="work-fairmont" data-size="half">
-        <a href="work/fairmont-mayakoba/" class="work-thumb" role="img" aria-label="Private pool suite at Fairmont Mayakoba, Riviera Maya" style="background-image:url('images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-suite-private-pool.webp')">
-          <div class="work-hover"><span>View project</span></div>
-        </a>
-        <div class="work-caption">
-          <h3>Fairmont Mayakoba, Riviera Maya</h3>
-          <span>Resort photography and lifestyle campaign</span>
-        </div>
-      </article>
-      <!-- block:work-hospitality -->
-      <article class="work-item js-reveal-up" data-block="work-hospitality" data-size="half">
-        <a href="work/" class="work-thumb" role="img" aria-label="Aerial view of a château-style hotel above a river at sunset" style="background-image:url('images/hospitality/chateau-hotel-aerial-river-sunset.webp')">
-          <div class="work-hover"><span>View project</span></div>
-        </a>
-        <div class="work-caption">
-          <h3>Hospitality portfolio</h3>
-          <span>Selected hotel photography</span>
-        </div>
-      </article>
-      <!-- block:work-waldorf -->
-      <article class="work-item js-reveal-up" data-block="work-waldorf" data-size="third">
-        <!-- TODO: case study -->
-        <div class="work-thumb" role="img" aria-label="Beachfront pool and palms at Waldorf Astoria Riviera Maya" style="background-image:url('images/waldorf-astoria/waldorf-astoria-riviera-maya-beach-pool.webp')">
-        </div>
-        <div class="work-caption">
-          <h3>Waldorf Astoria Riviera Maya</h3>
-          <span>Luxury resort photography</span>
-        </div>
-      </article>
-      <!-- block:work-sofitel -->
-      <article class="work-item js-reveal-up" data-block="work-sofitel" data-size="third">
-        <!-- TODO: case study -->
-        <div class="work-thumb" role="img" aria-label="Restaurant dining room at Sofitel Montreal Golden Mile" style="background-image:url('images/sofitel-montreal/sofitel-montreal-golden-mile-restaurant-dining-room.webp')">
-        </div>
-        <div class="work-caption">
-          <h3>Sofitel Montreal Golden Mile</h3>
-          <span>Hotel photography</span>
-        </div>
-      </article>
-      <!-- block:work-azur -->
-      <article class="work-item js-reveal-up" data-block="work-azur" data-size="third">
-        <!-- TODO: case study -->
-        <div class="work-thumb" role="img" aria-label="Couple sharing cocktails in a hotel bar, AZUR Legacy Collection" style="background-image:url('images/azur-legacy/azur-legacy-collection-cocktail-bar-couple.webp')">
-        </div>
-        <div class="work-caption">
-          <h3>AZUR Legacy Collection</h3>
-          <span>Brand campaign for a boutique hotel group</span>
-        </div>
-      </article>
-    </div>
-    <!-- /layout:home-work -->
-  </section>
-
-  <!-- Cinematic break -->
-  <section class="cine" aria-labelledby="cine-h">
-    <figure class="cine-photo" data-moment="picture-develops" data-moment-opts='{"look": "film"}'>
-      <img src="images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-balcony-sunset-view.webp" alt="Golden-hour view over the pools and jungle canopy from a balcony at Fairmont Mayakoba, Riviera Maya" width="2000" height="1331" loading="lazy" decoding="async">
-    </figure>
-    <div class="cine-type">
-      <h2 id="cine-h" class="cine-heading">Every property<br>has its own light.</h2>
-      <p class="cine-sub">We plan every shoot around it. <a href="work/fairmont-mayakoba/">Fairmont Mayakoba, Riviera Maya</a>: architectural, aerial and lifestyle photography.</p>
-    </div>
-  </section>
-
-  <!-- Services -->
-  <section class="services" id="services">
-    <div class="services-header js-reveal-fade">
-      <span class="services-pill">Full production, in-house</span>
-      <h2 class="section-heading">One team, from brief to final delivery</h2>
-      <div class="services-header-body">
-        <p class="services-intro">
-          Most hotels hire a photographer, then a videographer, then a stylist, a casting agent and a hair and makeup artist, and spend weeks getting them aligned. We do all of it in-house. Creative direction, styling, casting, hair and makeup, photography, video and post-production run under one plan, one crew and one schedule. Your property is shot once, consistently, and you receive a complete brand asset library.
-        </p>
-      </div>
-    </div>
-    <ul class="services-list">
-      <li class="service-row js-reveal-up" data-svc="0" style="--delay:0.00s">
-        <a href="services/hotel-photography/" class="service-link">
-          <h3 class="service-name">Architectural photography</h3>
-          <p class="service-line">Interiors, exteriors, suites and aerials that sell the space.</p>
-        </a>
-      </li>
-      <li class="service-row js-reveal-up" data-svc="1" style="--delay:0.06s">
-        <a href="services/hotel-lifestyle-photography/" class="service-link">
-          <h3 class="service-name">Lifestyle photography</h3>
-          <p class="service-line">Guests, dining, spa and experiences: cast, styled and directed to your brand.</p>
-        </a>
-      </li>
-      <li class="service-row js-reveal-up" data-svc="2" style="--delay:0.12s">
-        <a href="services/hotel-video-production/" class="service-link">
-          <h3 class="service-name">Hotel video production</h3>
-          <p class="service-line">Brand films, social cuts and B-roll, shot alongside the stills.</p>
-        </a>
-      </li>
-      <li class="service-row js-reveal-up" data-svc="3" style="--delay:0.18s">
-        <a href="services/hotel-campaign-production/" class="service-link">
-          <h3 class="service-name">Full production</h3>
-          <p class="service-line">Creative direction, styling, casting, hair and makeup, crew and post. All in-house.</p>
-        </a>
-      </li>
+  <div class="nav-overlay" id="navOverlay">
+    <ul>
+      <li><a href="work/">Work</a></li>
+      <li><a href="services/">Services</a></li>
+      <li><a href="clients/">Clients</a></li>
+      <li><a href="about/">About</a></li>
+      <li><a href="contact/">Contact</a></li>
     </ul>
-    <div class="services-img-panel">
-      <div class="svc-img svc-img--0 is-active" role="img" aria-label="Hotel bar with arched brass shelving, Sofitel Montreal Golden Mile" style="background-image:url('images/sofitel-montreal/sofitel-montreal-golden-mile-bar.webp')"></div>
-      <div class="svc-img svc-img--1" role="img" aria-label="Guest stepping into a spa plunge pool" style="background-image:url('images/services/hotel-spa-plunge-pool-lifestyle.webp')"></div>
-      <div class="svc-img svc-img--2" role="img" aria-label="Fairmont Le Château Frontenac above Quebec City at sunset" style="background-image:url('images/services/fairmont-le-chateau-frontenac-quebec-city-sunset.webp')"></div>
-      <div class="svc-img svc-img--3" role="img" aria-label="Traveller looking out over a coastline from a wildflower meadow" style="background-image:url('images/services/traveller-overlooking-coastline-wildflowers.webp')"></div>
-    </div>
-  </section>
+    <p>Approved vendor for Fairmont and Hilton</p>
+    <!-- TODO: Citizen North Instagram, LinkedIn, Vimeo URLs -->
+  </div>
+  <main id="main">
 
-  <!-- Clients -->
-  <section class="clients" id="clients">
-    <div class="clients-inner">
-      <div class="section-head clients-head js-reveal-fade">
-        <span class="clients-pill">Selected clients</span>
-        <h2 class="section-heading">Hotel and tourism brands we've produced for</h2>
-      </div>
-      <div class="clients-list-wrap js-reveal-fade">
-        <ul class="clients-col">
-          <li>Fairmont Hotels &amp; Resorts</li>
-          <li>Hilton</li>
-          <li>Waldorf Astoria</li>
-          <li>Sofitel</li>
-          <li>Club Med</li>
-          <li>AZUR Collection</li>
-          <li>Vail Resorts</li>
-          <li>Tourism Québec <!-- TODO: confirm exact client name --></li>
-          <li>Visit Canada</li>
-        </ul>
-        <div class="clients-divider"></div>
-        <ul class="clients-col">
-          <li>Le Massif de Charlevoix</li>
-          <li>Airbnb</li>
-          <li>Condé Nast</li>
-          <li>Lululemon</li>
-          <li>REI Co-op</li>
-          <li>Osprey Packs</li>
-          <li>Columbia Sportswear</li>
-          <li>G Adventures</li>
-          <!-- TODO: confirm Four Seasons -->
-        </ul>
+  <!-- Hero: the first screen says exactly what Citizen North is and does -->
+  <section class="hero">
+    <img class="hero__img" src="images/hero/resort-infinity-pool-palms-ocean.webp" srcset="images/hero/resort-infinity-pool-palms-ocean-800.webp 800w, images/hero/resort-infinity-pool-palms-ocean-1600.webp 1600w, images/hero/resort-infinity-pool-palms-ocean.webp 2400w" sizes="100vw" alt="Infinity pool lined with palms and sun loungers facing the ocean at a luxury resort" width="2400" height="1602" fetchpriority="high">
+    <div class="hero__inner">
+      <p class="hero__kicker">Hospitality production company &nbsp;/&nbsp; <a href="approved-vendor/">Approved vendor for Fairmont and Hilton</a></p>
+      <h1>Photography and film for luxury hotels and resorts</h1>
+      <div class="hero__side">
+        <p class="hero__sub">Citizen North is a hospitality production company. Creative direction, styling, casting, hair and makeup, photography and video: every part of your production handled in-house, by one team.</p>
+        <div class="hero__actions">
+          <a href="contact/" class="btn btn--red">Start a project</a>
+          <a href="work/" class="btn btn--line on-photo">See the work</a>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Where we work: cities are plain list items; the map places them by data-lat / data-lon.
-       data-tz is the city's time zone (live clock). data-label sets which side the name sits on. data-hub is where the lines start. -->
-  <section class="world" id="worldwide" aria-labelledby="world-h">
-    <div class="world-head">
-      <span class="world-pill js-reveal-fade">Where we work</span>
-      <h2 id="world-h" class="section-heading js-reveal">Six cities.<br>One crew on call.</h2>
-      <p class="world-text js-reveal-fade">Photographers, filmmakers, producers, stylists and hair and makeup artists in Vancouver, Los Angeles, Toronto, Montreal, London and Hong Kong. Wherever the property is, our team is a short flight away and on the ground for the right light. We work across the United States, Canada, Mexico, the Caribbean, Europe and Asia.</p>
+  <!-- 01 Who we are -->
+  <section class="who wrap" aria-labelledby="who-h">
+    <p class="sec-head"><span class="sec-head__num">01</span><span>Who we are</span></p>
+    <h2 id="who-h" class="statement" data-statement>Everything your property needs, in one production</h2>
+    <p class="who__lead rv">Photography and film for luxury hotels and resorts, planned around every channel you sell through. Strategy, styling, casting, hair and makeup, photography and video, all in-house. One team, one shoot, a brand asset library that lasts.</p>
+    <div class="who__cols">
+      <div class="who__col rv">
+        <span class="who__num">01</span>
+        <h3>One team, from brief to final delivery</h3>
+        <p>Most hotels hire a photographer, then a videographer, then a stylist, a casting agent and a hair and makeup artist, and spend weeks getting them aligned. We do all of it in-house. Creative direction, styling, casting, hair and makeup, <a href="services/hotel-photography/">photography</a>, <a href="services/hotel-video-production/">video</a> and post-production run under one plan, one crew and one schedule. Your property is shot once, consistently, and you receive a complete brand asset library.</p>
+      </div>
+      <div class="who__col rv">
+        <span class="who__num">02</span>
+        <h3>Built around the property</h3>
+        <p>We have produced photography and film for hotels, resorts and destinations for more than a decade. We understand how a property runs, how guests move through it, and what a marketing team needs from an asset library. We don't bring a house style. Every project starts from the property: its architecture, its light and its guest experience.</p>
+      </div>
+      <div class="who__col rv">
+        <span class="who__num">03</span>
+        <h3>Approved for Fairmont and Hilton</h3>
+        <p>Citizen North is an <a href="approved-vendor/">approved photography and video vendor for Fairmont Hotels &amp; Resorts and for Hilton</a>. We are also registered in the Marriott, IHG, Hyatt and Wyndham vendor programs. We build every shot list from the brand's current photography guidelines.</p>
+      </div>
+    </div>
+    <div class="who__cta rv"><a href="contact/" class="btn btn--red">Start a project <span aria-hidden="true">&rarr;</span></a></div>
+    <dl class="facts rv">
+      <div><dt>Crew in</dt><dd>Vancouver, Los Angeles, Toronto, Montreal, London, Hong Kong</dd></div>
+      <div><dt>Shooting</dt><dd>Worldwide</dd></div>
+      <div><dt>In-house</dt><dd>Creative, styling, casting, hair and makeup, photo, video, post</dd></div>
+      <div><dt>Approved vendor</dt><dd><a href="approved-vendor/">Fairmont, Hilton</a></dd></div>
+    </dl>
+  </section>
+
+  <!-- 02 Featured work: cards pin and stack as you scroll -->
+  <section class="feat" id="work" aria-labelledby="feat-h">
+    <div class="wrap"><p class="sec-head"><span class="sec-head__num">02</span><span>Featured work</span></p></div>
+    <h2 id="feat-h" class="sr-only">Featured work</h2>
+    <article class="feat__item">
+      <a href="work/fairmont-mayakoba/" class="feat__media">
+        <img src="images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-suite-private-pool.webp" srcset="images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-suite-private-pool-800.webp 800w, images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-suite-private-pool-1600.webp 1600w, images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-suite-private-pool.webp 2400w" sizes="(max-width: 700px) 100vw, 92vw" alt="Private pool suite at Fairmont Mayakoba, Riviera Maya" width="2400" height="1459" fetchpriority="high">
+        <span class="corner corner--tl" aria-hidden="true"></span><span class="corner corner--tr" aria-hidden="true"></span><span class="corner corner--bl" aria-hidden="true"></span><span class="corner corner--br" aria-hidden="true"></span>
+        <div class="feat__top"><span><b>01</b> / 04</span><span>Riviera Maya, Mexico</span></div>
+        <div class="feat__bottom">
+          <div>
+            <h3 class="feat__title">Fairmont Mayakoba</h3>
+            <p class="feat__scope">Architectural, aerial and lifestyle photography</p>
+          </div>
+          <span class="btn btn--line on-photo">View project <span aria-hidden="true">&rarr;</span></span>
+        </div>
+      </a>
+    </article>
+    <article class="feat__item">
+      <div class="feat__media">
+        <img src="images/waldorf-astoria/waldorf-astoria-riviera-maya-beach-pool.webp" srcset="images/waldorf-astoria/waldorf-astoria-riviera-maya-beach-pool-800.webp 800w, images/waldorf-astoria/waldorf-astoria-riviera-maya-beach-pool-1600.webp 1600w, images/waldorf-astoria/waldorf-astoria-riviera-maya-beach-pool.webp 2400w" sizes="(max-width: 700px) 100vw, 92vw" alt="Beachfront pool and palms at Waldorf Astoria Riviera Maya" width="2400" height="1600" fetchpriority="high">
+        <span class="corner corner--tl" aria-hidden="true"></span><span class="corner corner--tr" aria-hidden="true"></span><span class="corner corner--bl" aria-hidden="true"></span><span class="corner corner--br" aria-hidden="true"></span>
+        <div class="feat__top"><span><b>02</b> / 04</span><span>Riviera Maya, Mexico</span></div>
+        <div class="feat__bottom">
+          <div>
+            <h3 class="feat__title">Waldorf Astoria</h3>
+            <p class="feat__scope">Luxury resort photography</p>
+          </div>
+          <span class="feat__soon">Case study coming</span><!-- TODO: case study -->
+        </div>
+      </div>
+    </article>
+    <article class="feat__item">
+      <div class="feat__media">
+        <img src="images/sofitel-montreal/sofitel-montreal-golden-mile-restaurant-dining-room.webp" srcset="images/sofitel-montreal/sofitel-montreal-golden-mile-restaurant-dining-room-800.webp 800w, images/sofitel-montreal/sofitel-montreal-golden-mile-restaurant-dining-room-1600.webp 1600w, images/sofitel-montreal/sofitel-montreal-golden-mile-restaurant-dining-room.webp 2400w" sizes="(max-width: 700px) 100vw, 92vw" alt="Restaurant dining room at Sofitel Montreal Golden Mile" width="2400" height="1601" loading="lazy" decoding="async">
+        <span class="corner corner--tl" aria-hidden="true"></span><span class="corner corner--tr" aria-hidden="true"></span><span class="corner corner--bl" aria-hidden="true"></span><span class="corner corner--br" aria-hidden="true"></span>
+        <div class="feat__top"><span><b>03</b> / 04</span><span>Montreal, Canada</span></div>
+        <div class="feat__bottom">
+          <div>
+            <h3 class="feat__title">Sofitel Golden Mile</h3>
+            <p class="feat__scope">Hotel photography</p>
+          </div>
+          <span class="feat__soon">Case study coming</span><!-- TODO: case study -->
+        </div>
+      </div>
+    </article>
+    <article class="feat__item">
+      <div class="feat__media">
+        <img src="images/azur-legacy/azur-legacy-collection-cocktail-bar-couple.webp" srcset="images/azur-legacy/azur-legacy-collection-cocktail-bar-couple-800.webp 800w, images/azur-legacy/azur-legacy-collection-cocktail-bar-couple-1600.webp 1600w, images/azur-legacy/azur-legacy-collection-cocktail-bar-couple.webp 2400w" sizes="(max-width: 700px) 100vw, 92vw" alt="Couple sharing cocktails in a hotel bar, AZUR Legacy Collection" width="2400" height="1600" loading="lazy" decoding="async">
+        <span class="corner corner--tl" aria-hidden="true"></span><span class="corner corner--tr" aria-hidden="true"></span><span class="corner corner--bl" aria-hidden="true"></span><span class="corner corner--br" aria-hidden="true"></span>
+        <div class="feat__top"><span><b>04</b> / 04</span><span>Boutique hotel group</span></div>
+        <div class="feat__bottom">
+          <div>
+            <h3 class="feat__title">AZUR Legacy Collection</h3>
+            <p class="feat__scope">Brand campaign</p>
+          </div>
+          <span class="feat__soon">Case study coming</span><!-- TODO: case study -->
+        </div>
+      </div>
+    </article>
+    <div class="feat__more"><a href="work/" class="btn btn--line">View all work <span aria-hidden="true">&rarr;</span></a></div>
+  </section>
+
+  <!-- 03 In-house, A to Z -->
+  <section class="inhouse is-dark wrap" aria-labelledby="inhouse-h">
+    <p class="sec-head"><span class="sec-head__num">03</span><span>In-house, A to Z</span></p>
+    <h2 id="inhouse-h" class="inhouse__h rv">From strategy to final delivery, handled by our team</h2>
+    <div class="inhouse__grid">
+        <div class="inhouse__col rv">
+          <span class="inhouse__num">01</span>
+          <h3>Strategy and creative</h3>
+          <ul><li>Content strategy and asset planning</li><li>Creative direction and concept</li><li>Shot lists built to brand standards</li><li>Mood boards and treatments</li></ul>
+        </div>
+        <div class="inhouse__col rv">
+          <span class="inhouse__num">02</span>
+          <h3>Pre-production</h3>
+          <ul><li>Production and project management</li><li>Location scouting on property</li><li>Scheduling around occupancy and light</li><li>Casting and talent sourcing</li><li>Wardrobe, prop and food styling</li><li>Permits, insurance and logistics</li></ul>
+        </div>
+        <div class="inhouse__col rv">
+          <span class="inhouse__num">03</span>
+          <h3>Production</h3>
+          <ul><li>Architectural and interior photography</li><li>Lifestyle photography</li><li>Video and brand films</li><li>Drone and aerial</li><li>Hair and makeup</li><li>Crew, assistants and craft services</li></ul>
+        </div>
+        <div class="inhouse__col rv">
+          <span class="inhouse__num">04</span>
+          <h3>Post-production and delivery</h3>
+          <ul><li>Editing and retouching</li><li>Colour grading</li><li>Video editing and social cutdowns</li><li>Licensing and usage</li><li>Organized asset library delivery</li></ul>
+        </div>
+    </div>
+  </section>
+
+  <!-- 04 What we produce -->
+  <section class="make wrap" id="services" aria-labelledby="make-h">
+    <p class="sec-head"><span class="sec-head__num">04</span><span>What we produce</span></p>
+    <div class="make__grid">
+      <div>
+        <h2 id="make-h" class="make__h">What we produce.</h2>
+        <ul class="make__list">
+          <li data-name="Hotel Photography"><a href="services/hotel-photography/"><span class="make__num">01</span><span class="make__name">Luxury hotel and resort photography</span><span class="make__arr" aria-hidden="true">&rarr;</span></a></li>
+          <li data-name="Lifestyle Photography"><a href="services/hotel-lifestyle-photography/"><span class="make__num">02</span><span class="make__name">Hotel lifestyle photography</span><span class="make__arr" aria-hidden="true">&rarr;</span></a></li>
+          <li data-name="Video Production"><a href="services/hotel-video-production/"><span class="make__num">03</span><span class="make__name">Hotel and resort video production</span><span class="make__arr" aria-hidden="true">&rarr;</span></a></li>
+          <li data-name="Full Production"><a href="services/hotel-campaign-production/"><span class="make__num">04</span><span class="make__name">Full campaign production</span><span class="make__arr" aria-hidden="true">&rarr;</span></a></li>
+          <li data-name="Restaurant &amp; Bar"><a href="services/hotel-restaurant-photography/"><span class="make__num">05</span><span class="make__name">Hotel restaurant and bar photography</span><span class="make__arr" aria-hidden="true">&rarr;</span></a></li>
+          <li data-name="Openings &amp; Renovations"><a href="services/hotel-renovation-opening-photography/"><span class="make__num">06</span><span class="make__name">Openings, renovations and rebrands</span><span class="make__arr" aria-hidden="true">&rarr;</span></a></li>
+        </ul>
+        <div class="make__foot">
+          <p>One team, from brief to final delivery.</p>
+          <a href="services/" class="text-link">All services &rarr;</a>
+        </div>
+      </div>
+      <div class="make__preview" aria-hidden="true">
+        <div class="make__frame">
+            <img class="is-active" src="images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-penthouse-exterior-twilight.webp" srcset="images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-penthouse-exterior-twilight-800.webp 800w, images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-penthouse-exterior-twilight-1600.webp 1600w, images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-penthouse-exterior-twilight.webp 2000w" sizes="40vw" alt="Penthouse exterior at twilight with lit living spaces and rooftop pool, Fairmont Mayakoba" width="2000" height="1124" loading="lazy" decoding="async">
+            <img src="images/azur-legacy/azur-legacy-collection-cocktail-bar-couple.webp" srcset="images/azur-legacy/azur-legacy-collection-cocktail-bar-couple-800.webp 800w, images/azur-legacy/azur-legacy-collection-cocktail-bar-couple-1600.webp 1600w, images/azur-legacy/azur-legacy-collection-cocktail-bar-couple.webp 2400w" sizes="40vw" alt="Couple sharing cocktails in a hotel bar, AZUR Legacy Collection" width="2400" height="1600" loading="lazy" decoding="async">
+            <img src="images/waldorf-astoria/waldorf-astoria-riviera-maya-beach-pool.webp" srcset="images/waldorf-astoria/waldorf-astoria-riviera-maya-beach-pool-800.webp 800w, images/waldorf-astoria/waldorf-astoria-riviera-maya-beach-pool-1600.webp 1600w, images/waldorf-astoria/waldorf-astoria-riviera-maya-beach-pool.webp 2400w" sizes="40vw" alt="Beachfront pool and palms at Waldorf Astoria Riviera Maya" width="2400" height="1600" loading="lazy" decoding="async">
+            <img src="images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-rooftop-terrace-plunge-pool.webp" srcset="images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-rooftop-terrace-plunge-pool-800.webp 800w, images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-rooftop-terrace-plunge-pool-1600.webp 1600w, images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-rooftop-terrace-plunge-pool.webp 2000w" sizes="40vw" alt="Rooftop terrace with timber pergola, lounge seating and plunge pool, Fairmont Mayakoba" width="2000" height="1335" loading="lazy" decoding="async">
+            <img src="images/sofitel-montreal/sofitel-montreal-golden-mile-restaurant-dining-room.webp" srcset="images/sofitel-montreal/sofitel-montreal-golden-mile-restaurant-dining-room-800.webp 800w, images/sofitel-montreal/sofitel-montreal-golden-mile-restaurant-dining-room-1600.webp 1600w, images/sofitel-montreal/sofitel-montreal-golden-mile-restaurant-dining-room.webp 2400w" sizes="40vw" alt="Restaurant dining room with arched panels and round pendant lights, Sofitel Montreal Golden Mile" width="2400" height="1601" loading="lazy" decoding="async">
+            <img src="images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-lobby.webp" srcset="images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-lobby-800.webp 800w, images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-lobby-1600.webp 1600w, images/fairmont-mayakoba/fairmont-mayakoba-riviera-maya-lobby.webp 2000w" sizes="40vw" alt="Open-air lobby with timber beams and rocking chairs, Fairmont Mayakoba" width="2000" height="1342" loading="lazy" decoding="async">
+          <span class="corner corner--tl" aria-hidden="true"></span><span class="corner corner--tr" aria-hidden="true"></span><span class="corner corner--bl" aria-hidden="true"></span><span class="corner corner--br" aria-hidden="true"></span>
+        </div>
+        <p class="make__cap"><span class="make__cap-num">01 / 06</span><span class="make__cap-name">Hotel Photography</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 Clients -->
+  <section class="clients" aria-labelledby="clients-h">
+    <div class="wrap"><p class="sec-head"><span class="sec-head__num">05</span><span>In good company</span></p></div>
+    <h2 id="clients-h" class="sr-only">Hotel and tourism brands we've produced for</h2>
+    <!-- TODO: confirm Four Seasons -->
+    <div class="clients__row">
+      <ul><li>Fairmont Hotels &amp; Resorts</li><li>Hilton</li><li>Waldorf Astoria</li><li>Sofitel</li><li>Club Med</li><li>AZUR Collection</li><li>Vail Resorts</li><li>Tourism Québec <!-- TODO: confirm exact client name --></li><li>Visit Canada</li><li>Le Massif de Charlevoix</li><li>Airbnb</li><li>Condé Nast</li><li>Lululemon</li><li>REI Co-op</li><li>Osprey Packs</li><li>Columbia Sportswear</li><li>G Adventures</li></ul>
+      <ul aria-hidden="true"><li>Fairmont Hotels &amp; Resorts</li><li>Hilton</li><li>Waldorf Astoria</li><li>Sofitel</li><li>Club Med</li><li>AZUR Collection</li><li>Vail Resorts</li><li>Tourism Québec <!-- TODO: confirm exact client name --></li><li>Visit Canada</li><li>Le Massif de Charlevoix</li><li>Airbnb</li><li>Condé Nast</li><li>Lululemon</li><li>REI Co-op</li><li>Osprey Packs</li><li>Columbia Sportswear</li><li>G Adventures</li></ul>
+    </div>
+  </section>
+
+  <!-- 06 Where we work: cities are plain list items; the map places them by data-lat / data-lon. -->
+  <section class="world is-dark wrap" id="worldwide" aria-labelledby="world-h">
+    <p class="sec-head"><span class="sec-head__num">06</span><span>Where we work</span></p>
+    <div class="world__head">
+      <h2 id="world-h" class="rv">Six cities.<br>One crew on call.</h2>
+      <p class="rv">Photographers, filmmakers, producers, stylists and hair and makeup artists in Vancouver, Los Angeles, Toronto, Montreal, London and Hong Kong. We work across the United States, Canada, Mexico, the Caribbean, Europe and Asia.</p>
     </div>
     <div class="world-map" data-world data-hub="Toronto">
       <div class="world-canvas">
@@ -467,8 +368,8 @@
 
   <section class="faq" aria-labelledby="faq-h">
     <div class="faq-head js-reveal-fade">
-      <span class="section-label">FAQ</span>
-      <h2 id="faq-h" class="section-heading">Questions hotel marketing teams ask us</h2>
+      <span class="section-label">07 / FAQ</span>
+      <h2 id="faq-h" class="section-heading">Questions hotel teams ask us</h2>
     </div>
     <div class="faq-list">
       <details class="faq-item">
@@ -498,25 +399,24 @@
     </div>
   </section>
 
+  </main>
 
-  <!-- Footer (identical on every page): close-type on the red band, then the dark directory -->
-  <footer class="closing" id="contact">
-    <div class="closing__cta">
-      <p class="closing__label">Contact</p>
-      <h2 class="closing__title">Planning a hotel shoot?<br>Tell us about the property.</h2>
-      <p class="closing__line">Send the property, location, rough dates and what you need: photography, video or both.</p>
-      <div class="closing__actions">
-        <a href="contact/" class="closing__btn">Start a project<span aria-hidden="true">&rarr;</span></a>
-        <a href="mailto:aaron@citizennorth.co?subject=New%20project%3A%20%5Bproperty%20name%5D" class="closing__mail">aaron@citizennorth.co</a>
+  <footer class="footer" id="contact">
+    <div class="footer__cta">
+      <h2 class="footer__title">Planning a<br>hotel shoot<span>?</span></h2>
+      <div class="footer__cta-side">
+        <p>Tell us about the property, the location, rough dates and what you need: photography, video or both.</p>
+        <a href="mailto:aaron@citizennorth.co?subject=New%20project%3A%20%5Bproperty%20name%5D" class="footer__mail">aaron@citizennorth.co</a>
+        <a href="contact/" class="btn btn--red">Start a project <span aria-hidden="true">&rarr;</span></a>
       </div>
     </div>
-    <div class="closing__dir">
-      <div class="closing__brand">
-        <a href="./" class="closing__name">Citizen North</a>
-        <p class="closing__entity">Citizen North is a luxury hospitality production company. We produce photography and film for hotels and resorts, with every part of the production in-house. Approved vendor for Fairmont and Hilton.</p>
+    <div class="footer__dir">
+      <div class="footer__brand">
+        <a href="./" class="logo"><span>Citizen</span><span>North</span></a>
+        <p>Citizen North is a luxury hospitality production company. We produce photography and film for hotels and resorts, with every part of the production in-house. Approved vendor for Fairmont and Hilton.</p>
       </div>
-      <nav class="closing__col" aria-label="Services">
-        <p class="closing__label">Services</p>
+      <nav class="footer__col" aria-label="Services">
+        <h2>Services</h2>
         <ul>
           <li><a href="services/hotel-photography/">Hotel Photography</a></li>
           <li><a href="services/hotel-lifestyle-photography/">Lifestyle Photography</a></li>
@@ -526,33 +426,34 @@
           <li><a href="services/hotel-renovation-opening-photography/">Openings & Renovations</a></li>
         </ul>
       </nav>
-      <nav class="closing__col" aria-label="Company">
-        <p class="closing__label">Company</p>
+      <nav class="footer__col" aria-label="Company">
+        <h2>Navigate</h2>
         <ul>
+          <li><a href="./">Home</a></li>
           <li><a href="work/">Work</a></li>
+          <li><a href="clients/">Clients</a></li>
           <li><a href="about/">About</a></li>
           <li><a href="approved-vendor/">Approved Vendor</a></li>
           <li><a href="contact/">Contact</a></li>
         </ul>
       </nav>
-      <div class="closing__col">
-        <p class="closing__label">Follow</p>
+      <div class="footer__col">
+        <h2>Follow</h2>
         <!-- TODO: Citizen North Instagram, LinkedIn, Vimeo URLs -->
         <ul>
           <li><a href="mailto:aaron@citizennorth.co">Email</a></li>
         </ul>
       </div>
     </div>
-    <div class="closing__legal">
-      <span>&copy; 2026 Citizen North Inc. All rights reserved.</span>
+    <div class="footer__legal">
+      <span>&copy; 2026 Citizen North Inc.</span>
       <a href="approved-vendor/">Approved vendor for Fairmont and Hilton</a>
       <!-- TODO: link Privacy Policy and Terms once those pages exist -->
-      <a href="#top" class="closing__top">Back to top<span aria-hidden="true">&uarr;</span></a>
+      <a href="#top">Back to top &uarr;</a>
     </div>
   </footer>
 
   <script src="script.js"></script>
   <script src="world.js" defer></script>
-  <script type="module" src="assets/moments/moments.js"></script>
 </body>
 </html>
